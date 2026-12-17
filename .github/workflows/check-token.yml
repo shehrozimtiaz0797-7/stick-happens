@@ -1,0 +1,34 @@
+name: Check YouTube token
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Which channel does the token belong to
+        env:
+          CID: ${{ secrets.SH_YT_CLIENT_ID }}
+          CSEC: ${{ secrets.SH_YT_CLIENT_SECRET }}
+          RT: ${{ secrets.SH_YT_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.parse, urllib.request
+          for k in ('CID', 'CSEC', 'RT'):
+              print(k, 'set' if os.environ.get(k) else 'MISSING')
+          body = urllib.parse.urlencode({'client_id': os.environ['CID'], 'client_secret': os.environ['CSEC'],
+                                         'refresh_token': os.environ['RT'], 'grant_type': 'refresh_token'}).encode()
+          try:
+              tok = json.load(urllib.request.urlopen('https://oauth2.googleapis.com/token', body))
+          except urllib.error.HTTPError as e:
+              print('TOKEN ERROR', e.code, e.read().decode()[:300]); raise SystemExit(1)
+          print('scope:', tok.get('scope'))
+          req = urllib.request.Request('https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true',
+                                       headers={'Authorization': 'Bearer ' + tok['access_token']})
+          try:
+              d = json.load(urllib.request.urlopen(req))
+          except urllib.error.HTTPError as e:
+              print('API ERROR', e.code, e.read().decode()[:400]); raise SystemExit(1)
+          for c in d.get('items', []):
+              print('CHANNEL:', c['id'], '|', c['snippet']['title'], '|', c['snippet'].get('customUrl'), '| videos', c['statistics'].get('videoCount'))
+          if not d.get('items'):
+              print('NO CHANNEL on this Google account')
+          EOF
