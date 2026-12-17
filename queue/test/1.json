@@ -68,14 +68,29 @@
    },
    {
     "who": "a",
-    "say": "It's a *very* thoughtful gift.",
+    "say": "I *really* shouldn't have.",
     "face": "smug",
     "pose": "hips",
     "shot": "medium"
    },
    {
     "who": "b",
-    "say": "...It's the mug *I* gave you.",
+    "say": "Wait, why is it *already* open?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?"
+   },
+   {
+    "who": "a",
+    "say": "I checked that it was *good.*",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "close"
+   },
+   {
+    "who": "b",
+    "say": "...It's the mug *I* gave you!",
     "face": "shock",
     "pose": "point",
     "shot": "close",
@@ -89,8 +104,23 @@
    },
    {
     "who": "a",
-    "say": "Like I said. *Thoughtful.*",
+    "say": "Last year. I *remembered.*",
     "face": "smug",
+    "pose": "hips",
+    "shot": "medium"
+   },
+   {
+    "who": "b",
+    "say": "You *re-gifted* my own gift!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger"
+   },
+   {
+    "who": "a",
+    "say": "Exactly. It's *eco-friendly.*",
+    "face": "happy",
     "pose": "shrug",
     "shot": "close",
     "shake": true,

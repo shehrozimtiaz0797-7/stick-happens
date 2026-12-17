@@ -86,8 +86,40 @@
     "say": "Six hours. It's *really* good though.",
     "face": "happy",
     "pose": "shrug",
+    "shot": "close"
+   },
+   {
+    "who": "b",
+    "say": "Did you study *anything?*",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger"
+   },
+   {
+    "who": "a",
+    "say": "I *color-coded* my notes.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "sparkle"
+   },
+   {
+    "who": "b",
+    "say": "So... what's on the *test?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?"
+   },
+   {
+    "who": "a",
+    "say": "I'll find out *tomorrow!*",
+    "face": "scared",
+    "pose": "up",
     "shot": "close",
     "shake": true,
+    "flash": true,
     "after_sfx": "drum",
     "react": {
      "b": {

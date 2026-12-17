@@ -77,23 +77,57 @@
    },
    {
     "who": "b",
-    "say": "So what do we do *now?*",
+    "say": "What's wrong with *December?*",
     "face": "normal",
     "pose": "shrug",
     "shot": "medium"
    },
    {
     "who": "a",
-    "say": "We *bulk.* With cookies.",
+    "say": "December has *cookies.* And pie.",
     "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "mark": "sparkle"
+   },
+   {
+    "who": "b",
+    "say": "And *January?*",
+    "face": "smug",
     "pose": "hips",
+    "shot": "close"
+   },
+   {
+    "who": "a",
+    "say": "January has *motivation!*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium"
+   },
+   {
+    "who": "b",
+    "say": "You said that *last* year.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "sad",
+      "mark": "sweat"
+     }
+    }
+   },
+   {
+    "who": "a",
+    "say": "...And it *worked!* For two days.",
+    "face": "shock",
+    "pose": "point",
     "shot": "close",
     "shake": true,
     "after_sfx": "drum",
     "react": {
      "b": {
-      "face": "happy",
-      "mark": "sparkle"
+      "face": "happy"
      }
     }
    }
