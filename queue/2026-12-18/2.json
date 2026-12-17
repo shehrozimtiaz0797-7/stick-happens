@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-18-gym-next-year",
+ "slot": 1,
+ "topic": "New Year resolutions",
+ "title": "Starting The Gym In January… Obviously 💪😂 #shorts",
+ "description": "Starting The Gym In January… Obviously 💪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #relatable #funny",
+ "tags": [
+  "new year resolution",
+  "gym",
+  "gym motivation",
+  "christmas cookies",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "gym",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#3a86ff",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+4Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#ff922b",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Next year I'm going to the *gym!*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Why not start *today?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Today?! It's still *December!*",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "sfx": "boom",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "What's wrong with *December?*",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "December has *cookies.* And pie.",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "And *January?*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "January has *motivation!*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You said that *last* year.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "sad",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "...And it *worked!* For two days.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "shake": true,
+    "after_sfx": "drum",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}

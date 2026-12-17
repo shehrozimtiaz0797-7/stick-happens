@@ -1,0 +1,13 @@
+name: Channel settings
+on: workflow_dispatch
+jobs:
+  settings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check and set channel settings
+        env:
+          SH_YT_CLIENT_ID: ${{ secrets.SH_YT_CLIENT_ID }}
+          SH_YT_CLIENT_SECRET: ${{ secrets.SH_YT_CLIENT_SECRET }}
+          SH_YT_REFRESH_TOKEN: ${{ secrets.SH_YT_REFRESH_TOKEN }}
+        run: python channel_settings.py

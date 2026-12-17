@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-18-gift-cards",
+ "slot": 3,
+ "topic": "Last-minute Christmas shopping",
+ "title": "My Last-Minute Christmas Shopping Plan 🎁💸😂 #shorts",
+ "description": "My Last-Minute Christmas Shopping Plan 🎁💸😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #christmas #relatable",
+ "tags": [
+  "christmas shopping",
+  "last minute gifts",
+  "gift cards",
+  "christmas",
+  "holiday",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts"
+ ],
+ "skit": {
+  "scene": "store",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#ff4d5e",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#3a86ff",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-GB-HollieNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Christmas is in *one week!*",
+    "face": "scared",
+    "pose": "up",
+    "shot": "wide",
+    "pause": 0.2,
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    }
+   },
+   {
+    "who": "b",
+    "say": "Did you buy any *gifts?*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Relax. I have a *plan.*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2,
+    "mark": "sparkle"
+   },
+   {
+    "who": "b",
+    "say": "Is the plan *shopping?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "pause": 0.2,
+    "mark": "?"
+   },
+   {
+    "who": "a",
+    "say": "The plan is *gift cards.*",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "For *everyone?!*",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2,
+    "mark": "!",
+    "sfx": "boom"
+   },
+   {
+    "who": "a",
+    "say": "Even for *you.*",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2,
+    "react": {
+     "b": {
+      "face": "happy",
+      "mark": "sparkle"
+     }
+    }
+   },
+   {
+    "who": "b",
+    "say": "Aww! How *much?*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Five dollars. *It's the thought.*",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2,
+    "shake": true,
+    "after_sfx": "drum",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    }
+   }
+  ]
+ }
+}
