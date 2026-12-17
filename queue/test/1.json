@@ -1,0 +1,107 @@
+{
+ "id": "secret-santa",
+ "slot": 0,
+ "topic": "Secret Santa",
+ "title": "My Secret Santa Gift Was… Mine?! 🎁😂 #shorts",
+ "description": "My Secret Santa Gift Was… Mine?! 🎁😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #relatable #funny",
+ "tags": [
+  "secret santa",
+  "christmas",
+  "christmas gift",
+  "office humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "office",
+  "end_shot": "wide",
+  "tail": 1.0,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "+8%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "suit",
+    "shirt": "#e8413c",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "+6%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "I got you a *Secret Santa* gift!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    }
+   },
+   {
+    "who": "b",
+    "say": "Oh wow, you *shouldn't* have!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle"
+   },
+   {
+    "who": "a",
+    "say": "It's a *very* thoughtful gift.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium"
+   },
+   {
+    "who": "b",
+    "say": "...It's the mug *I* gave you.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    }
+   },
+   {
+    "who": "a",
+    "say": "Like I said. *Thoughtful.*",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "shake": true,
+    "after_sfx": "drum",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "gym-next-year",
+ "slot": 1,
+ "topic": "New Year resolutions",
+ "title": "Starting The Gym In January… Obviously 💪😂 #shorts",
+ "description": "Starting The Gym In January… Obviously 💪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #relatable #funny",
+ "tags": [
+  "new year resolution",
+  "gym",
+  "gym motivation",
+  "christmas cookies",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "home",
+  "end_shot": "wide",
+  "tail": 1.0,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#3a86ff",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "+8%",
+     "pitch": "+4Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#ff922b",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "+8%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Next year I'm going to the *gym!*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    }
+   },
+   {
+    "who": "b",
+    "say": "Why not start *today?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?"
+   },
+   {
+    "who": "a",
+    "say": "Today?! It's still *December!*",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "sfx": "boom",
+    "mark": "!"
+   },
+   {
+    "who": "b",
+    "say": "So what do we do *now?*",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "medium"
+   },
+   {
+    "who": "a",
+    "say": "We *bulk.* With cookies.",
+    "face": "happy",
+    "pose": "hips",
+    "shot": "close",
+    "shake": true,
+    "after_sfx": "drum",
+    "react": {
+     "b": {
+      "face": "happy",
+      "mark": "sparkle"
+     }
+    }
+   }
+  ]
+ }
+}

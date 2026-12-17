@@ -1,0 +1,67 @@
+name: Stick Happens daily Shorts
+on:
+  schedule:
+    - cron: "17 20 * * *"     # renders tomorrow's (UTC) queue and schedules it
+  workflow_dispatch:
+    inputs:
+      dir:
+        description: "Queue folder to make (e.g. test or 2026-12-19); empty = tomorrow (UTC)"
+        default: ""
+      upload:
+        description: "Upload (scheduled at the slots) to Stick Happens"
+        type: boolean
+        default: true
+concurrency:
+  group: stick-daily
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      SKIT_FONT: ${{ github.workspace }}/fonts/Poppins-Black.ttf
+      # public times (UTC) for slot 0..3 = 7 PM / 10 PM US Eastern, 5:30 PM India, noon US Eastern
+      SLOTS: "00:00,03:00,12:00,17:00"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Tools
+        run: |
+          sudo apt-get update -o Acquire::Retries=3 >/dev/null 2>&1 || true
+          timeout 600 sudo apt-get install -y ffmpeg >/dev/null || pip install -q imageio-ffmpeg
+          pip install -q pillow numpy edge-tts
+          mkdir -p fonts && curl -sL -o fonts/Poppins-Black.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Black.ttf
+      - name: Make and upload
+        env:
+          DIR_IN: ${{ inputs.dir }}
+          DO_UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
+          SH_YT_CLIENT_ID: ${{ secrets.SH_YT_CLIENT_ID }}
+          SH_YT_CLIENT_SECRET: ${{ secrets.SH_YT_CLIENT_SECRET }}
+          SH_YT_REFRESH_TOKEN: ${{ secrets.SH_YT_REFRESH_TOKEN }}
+        run: |
+          DAY=$(date -u -d tomorrow +%F)
+          DIR=${DIR_IN:-$DAY}
+          [ "$DIR" = "test" ] || DAY=$DIR
+          if [ ! -d "queue/$DIR" ]; then echo "No queue/$DIR — nothing to make"; exit 0; fi
+          mkdir -p out
+          IFS=, read -ra S <<< "$SLOTS"
+          for f in queue/$DIR/*.json; do
+            id=$(python -c "import json;print(json.load(open('$f'))['id'])")
+            slot=$(python -c "import json;print(json.load(open('$f')).get('slot',0))")
+            if python -c "import json,sys;h=json.load(open('history.json')) if __import__('os').path.exists('history.json') else [];sys.exit(0 if any(x['id']=='$id' for x in h) else 1)"; then echo "skip $id (done)"; continue; fi
+            echo "== $id (slot $slot)"
+            python make.py "$f" "out/$id.mp4" || { echo "render failed: $id"; continue; }
+            if [ "$DO_UPLOAD" = "true" ]; then python upload.py "$f" "out/$id.mp4" "${DAY}T${S[$slot]}:00Z" || echo "upload failed: $id"; fi
+          done
+      - name: Save history and previews
+        if: always()
+        run: |
+          git config user.name stick-bot; git config user.email stick-bot@users.noreply.github.com
+          if [ -f history.json ]; then git add history.json; git commit -m "history $(date -u +%F)" || true; git pull --rebase -q || true; git push || true; fi
+          if ls out/*.mp4 >/dev/null 2>&1; then
+            cp out/*.mp4 /tmp/; git checkout -q --orphan out; git rm -rq --cached . >/dev/null 2>&1 || true
+            rm -rf -- * .github 2>/dev/null || true; cp /tmp/*.mp4 .; git add *.mp4; git commit -qm "previews $(date -u +%F)"; git push -fq origin out
+          fi

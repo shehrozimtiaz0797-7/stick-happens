@@ -1,0 +1,101 @@
+{
+ "id": "finals-playlist",
+ "slot": 2,
+ "topic": "Finals week",
+ "title": "I Studied For Finals For 6 Hours… Kind Of 📚😂 #shorts",
+ "description": "I Studied For Finals For 6 Hours… Kind Of 📚😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #relatable #funny",
+ "tags": [
+  "finals week",
+  "exam",
+  "study",
+  "school memes",
+  "college",
+  "relatable",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "home",
+  "end_shot": "wide",
+  "tail": 1.0,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#9c36b5",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-AnaNeural",
+     "rate": "+6%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#20c997",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "+6%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Finals start *tomorrow!*",
+    "face": "scared",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    }
+   },
+   {
+    "who": "b",
+    "say": "Did you *study?*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close"
+   },
+   {
+    "who": "a",
+    "say": "I made a *study playlist.*",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "medium",
+    "mark": "sparkle"
+   },
+   {
+    "who": "b",
+    "say": "...How long did *that* take?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?"
+   },
+   {
+    "who": "a",
+    "say": "Six hours. It's *really* good though.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "shake": true,
+    "after_sfx": "drum",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    }
+   }
+  ]
+ }
+}
