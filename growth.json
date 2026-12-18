@@ -39,25 +39,29 @@
     "id": "2026-12-19-no-spoilers",
     "slot": 0,
     "topic": "Big movie opening weekend spoilers",
-    "scene": "cafe"
+    "scene": "cafe",
+    "videoId": "Q380cvz76dA"
    },
    {
     "id": "2026-12-19-winter-break-bored",
     "slot": 1,
     "topic": "Winter break starts",
-    "scene": "kitchen"
+    "scene": "kitchen",
+    "videoId": "O7Qt3FmTm-U"
    },
    {
     "id": "2026-12-19-beat-the-traffic",
     "slot": 2,
     "topic": "Holiday travel traffic",
-    "scene": "street"
+    "scene": "street",
+    "videoId": "QPghDGdKo7Y"
    },
    {
     "id": "2026-12-19-shortest-day-plan",
     "slot": 3,
     "topic": "Shortest day of the year (winter solstice)",
-    "scene": "park"
+    "scene": "park",
+    "videoId": "VJd7jGa_9b4"
    }
   ]
  }
