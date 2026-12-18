@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-19-beat-the-traffic",
+ "slot": 2,
+ "topic": "Holiday travel traffic",
+ "title": "Leaving At 5 AM To Beat Holiday Traffic 🚗😂 #shorts",
+ "description": "Leaving At 5 AM To Beat Holiday Traffic 🚗😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #roadtrip #holidaytravel",
+ "tags": [
+  "holiday traffic",
+  "holiday travel",
+  "road trip",
+  "christmas travel",
+  "dad jokes",
+  "family road trip",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "street",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#3b3b4f",
+    "x": 330,
+    "voice": {
+     "free": "en-IN-PrabhatNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#e64980",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "We leave at *5 AM* sharp!",
+    "face": "happy",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Why so *early?*",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "To beat the holiday *traffic.*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Genius. Is the car *packed?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Packed since *Tuesday.*",
+    "face": "happy",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Snacks? Charger? *Gifts?*",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "All in the *trunk.*",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then why aren't we *moving?*",
+    "face": "angry",
+    "pose": "up",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Everyone had the *same* idea.",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "close",
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "We're stuck in traffic at *5 AM?!*",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Next year we leave *yesterday.*",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "shake": true,
+    "after_sfx": "drum"
+   }
+  ],
+  "lead": 0.3
+ }
+}

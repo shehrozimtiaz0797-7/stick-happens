@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-19-no-spoilers",
+ "slot": 0,
+ "topic": "Big movie opening weekend spoilers",
+ "title": "I Begged My Friend For Zero Spoilers… 🍿😂 #shorts",
+ "description": "I Begged My Friend For Zero Spoilers… 🍿😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #spoilers #movies",
+ "tags": [
+  "movie spoilers",
+  "no spoilers",
+  "opening weekend",
+  "movie night",
+  "friends",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy",
+  "cinema"
+ ],
+ "skit": {
+  "scene": "cafe",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#1c7ed6",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#f08c00",
+    "pants": "#3b3b4f",
+    "x": 750,
+    "voice": {
+     "free": "en-US-AriaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "I saw the *big* movie last night!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Stop! Don't *spoil* anything!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Relax. I'm a *vault.*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I muted *every* app for days.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wow. Total *dedication.*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I even walked here *blindfolded.*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "So you know *nothing* at all?",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Nothing. Not even who *wins.*",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Oh, the *hero* wins.",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "medium",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You just *spoiled* the ending!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Relax, I *made* that up.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait… so the *villain* wins?!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2,
+    "shake": true,
+    "after_sfx": "drum"
+   }
+  ],
+  "lead": 0.3
+ }
+}

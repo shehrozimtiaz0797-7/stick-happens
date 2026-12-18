@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-19-winter-break-bored",
+ "slot": 1,
+ "topic": "Winter break starts",
+ "title": "Winter Break Day 1: Already Bored ❄️😂 #shorts",
+ "description": "Winter Break Day 1: Already Bored ❄️😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #winterbreak #momlife",
+ "tags": [
+  "winter break",
+  "christmas break",
+  "school holidays",
+  "bored kid",
+  "mom and kid",
+  "family humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "kitchen",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#ffd43b",
+    "pants": "#2f5fb3",
+    "x": 330,
+    "voice": {
+     "free": "en-US-AnaNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#ae3ec9",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Mom, winter break *started!*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Yay! Two weeks of *family* time!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I'm *bored.*",
+    "face": "sad",
+    "pose": "idle",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "It's been *four* minutes!",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Four *long* minutes.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Go play outside in the *snow!*",
+    "face": "normal",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Snow is just *cold* water.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then read a *book!*",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Books are just *quiet* phones.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. Help me *clean* the kitchen.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wow, I have *so* much homework!",
+    "face": "scared",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sweat",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2,
+    "shake": true,
+    "after_sfx": "drum"
+   }
+  ],
+  "lead": 0.3
+ }
+}

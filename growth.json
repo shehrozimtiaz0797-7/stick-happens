@@ -1,0 +1,64 @@
+[
+ {
+  "date": "2026-12-18",
+  "videos": [
+   {
+    "id": "2026-12-18-secret-santa",
+    "slot": 0,
+    "topic": "Secret Santa",
+    "scene": "office",
+    "videoId": "UgoiGtccD9s"
+   },
+   {
+    "id": "2026-12-18-gym-next-year",
+    "slot": 1,
+    "topic": "New Year resolutions",
+    "scene": "gym",
+    "videoId": "obc40s8NfRY"
+   },
+   {
+    "id": "2026-12-18-finals-playlist",
+    "slot": 2,
+    "topic": "Finals week",
+    "scene": "bedroom",
+    "videoId": "RNUV4C6siC0"
+   },
+   {
+    "id": "2026-12-18-gift-cards",
+    "slot": 3,
+    "topic": "Last-minute Christmas shopping",
+    "scene": "store",
+    "videoId": "2VsSAa8gQJQ"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "videos": [
+   {
+    "id": "2026-12-19-no-spoilers",
+    "slot": 0,
+    "topic": "Big movie opening weekend spoilers",
+    "scene": "cafe"
+   },
+   {
+    "id": "2026-12-19-winter-break-bored",
+    "slot": 1,
+    "topic": "Winter break starts",
+    "scene": "kitchen"
+   },
+   {
+    "id": "2026-12-19-beat-the-traffic",
+    "slot": 2,
+    "topic": "Holiday travel traffic",
+    "scene": "street"
+   },
+   {
+    "id": "2026-12-19-shortest-day-plan",
+    "slot": 3,
+    "topic": "Shortest day of the year (winter solstice)",
+    "scene": "park"
+   }
+  ]
+ }
+]

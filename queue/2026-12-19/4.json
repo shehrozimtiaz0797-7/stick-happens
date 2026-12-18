@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-19-shortest-day-plan",
+ "slot": 3,
+ "topic": "Shortest day of the year (winter solstice)",
+ "title": "My Genius Plan For The Shortest Day Of The Year ☀️😂 #shorts",
+ "description": "My Genius Plan For The Shortest Day Of The Year ☀️😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #wintersolstice #worklife",
+ "tags": [
+  "shortest day of the year",
+  "winter solstice",
+  "work humor",
+  "boss",
+  "office life",
+  "work from home",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "park",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#15aabf",
+    "pants": "#3b3b4f",
+    "x": 750,
+    "voice": {
+     "free": "en-GB-HollieNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Shortest day of the year is *Monday!*",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "wide",
+    "sfx": "pop",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Cool. So what's the *plan?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I only work while it's *sunny.*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Sunset is at like *four* PM!",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Exactly. Short day, *short* shift.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Your boss will *never* agree.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "He already did. He *loved* it!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait, really? *Why?*",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "?",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Same rule applies all *summer.*",
+    "face": "happy",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Summer sunset is *nine* PM!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "a": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "…I did not *think* this through.",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "sweat",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2,
+    "shake": true,
+    "after_sfx": "drum"
+   }
+  ],
+  "lead": 0.3
+ }
+}
