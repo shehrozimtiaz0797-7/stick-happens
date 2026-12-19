@@ -23,7 +23,7 @@ jobs:
     env:
       SKIT_FONT: ${{ github.workspace }}/fonts/Poppins-Black.ttf
       # public times (UTC) for slot 0..3 = 7 PM / 10 PM US Eastern, 5:30 PM India, noon US Eastern
-      SLOTS: "00:00,03:00,12:00,17:00"
+      SLOTS: "00:00,03:00,12:00,15:00"   # owner 19 Dec: 4th slot 11 PM MY instead of 1 AM
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

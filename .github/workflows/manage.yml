@@ -1,0 +1,51 @@
+name: Manage one of our videos (owner request only)
+on:
+  workflow_dispatch:
+    inputs:
+      action: { description: "delete | reschedule", required: true }
+      id: { description: "video id", required: true }
+      publishAt: { description: "for reschedule: new UTC time, e.g. 2026-12-19T15:00:00Z", required: false, default: "" }
+permissions:
+  contents: read
+jobs:
+  manage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Act
+        env:
+          SH_YT_CLIENT_ID: ${{ secrets.SH_YT_CLIENT_ID }}
+          SH_YT_CLIENT_SECRET: ${{ secrets.SH_YT_CLIENT_SECRET }}
+          SH_YT_REFRESH_TOKEN: ${{ secrets.SH_YT_REFRESH_TOKEN }}
+          ACTION: ${{ inputs.action }}
+          VID: ${{ inputs.id }}
+          AT: ${{ inputs.publishAt }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.parse, urllib.request, urllib.error
+          def call(url, data=None, method="GET", tok=None, form=False):
+              h = {"Authorization": "Bearer " + tok} if tok else {}
+              if data is not None:
+                  if form: data = urllib.parse.urlencode(data).encode()
+                  else: data = json.dumps(data).encode(); h["Content-Type"] = "application/json"
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(url, data, h, method=method)); b = r.read()
+                  return json.loads(b) if b else {}
+              except urllib.error.HTTPError as e:
+                  raise SystemExit(f"{e.code} {e.read().decode()[:400]}")
+          tok = call("https://oauth2.googleapis.com/token", {"client_id": os.environ["SH_YT_CLIENT_ID"], "client_secret": os.environ["SH_YT_CLIENT_SECRET"],
+                     "refresh_token": os.environ["SH_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, "POST", form=True)["access_token"]
+          me = call("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", tok=tok)["items"][0]
+          assert "stick happens" in me["snippet"]["title"].lower(), me["snippet"]["title"]
+          v = call("https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id=" + os.environ["VID"], tok=tok)["items"][0]
+          assert v["snippet"]["channelId"] == me["id"], "not our video"
+          print("video:", v["snippet"]["title"], v["status"]["privacyStatus"], v["status"].get("publishAt"))
+          if os.environ["ACTION"] == "delete":
+              call("https://www.googleapis.com/youtube/v3/videos?id=" + os.environ["VID"], method="DELETE", tok=tok); print("DELETED", os.environ["VID"])
+          elif os.environ["ACTION"] == "reschedule":
+              st = v["status"]
+              assert st["privacyStatus"] == "private" and st.get("publishAt"), "only our own scheduled, never-published videos"
+              body = {"id": v["id"], "status": {"privacyStatus": "private", "publishAt": os.environ["AT"], "selfDeclaredMadeForKids": False,
+                      "embeddable": st.get("embeddable", True), "license": st.get("license", "youtube"), "publicStatsViewable": st.get("publicStatsViewable", True)}}
+              r = call("https://www.googleapis.com/youtube/v3/videos?part=status", body, "PUT", tok); print("RESCHEDULED", r["status"].get("publishAt"))
+          EOF
