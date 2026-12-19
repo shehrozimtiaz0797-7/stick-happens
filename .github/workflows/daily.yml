@@ -45,7 +45,26 @@ jobs:
           DAY=$(date -u -d tomorrow +%F)
           DIR=${DIR_IN:-$DAY}
           [ "$DIR" = "test" ] || DAY=$DIR
-          if [ ! -d "queue/$DIR" ]; then echo "No queue/$DIR — nothing to make"; exit 0; fi
+          # Backup (owner 19 Dec): if the Claude writer left this day short of 4 skits, take the missing slots
+          # from khufia-ghar branch "stick-backup" (written by Gemini there at 02:35 MY).
+          if [ "$DIR" != "test" ]; then
+            mkdir -p "queue/$DIR" /tmp/bk
+            if git fetch -q --depth 1 https://github.com/shehrozimtiaz0797-7/khufia-ghar stick-backup 2>/dev/null; then
+              git archive FETCH_HEAD "$DIR" 2>/dev/null | tar -x -C /tmp/bk 2>/dev/null || true
+            fi
+            for f in /tmp/bk/$DIR/*.json; do
+              [ -f "$f" ] || continue
+              python - "$f" "queue/$DIR" <<'PY'
+          import glob, json, shutil, sys, os
+          src, q = sys.argv[1], sys.argv[2]
+          have = {json.load(open(p)).get("slot", 0) for p in glob.glob(q + "/*.json")}
+          s = json.load(open(src))
+          if s.get("slot", 0) not in have:
+              shutil.copy(src, os.path.join(q, "backup-" + os.path.basename(src))); print("backup skit used for slot", s["slot"], s["id"])
+          PY
+            done
+          fi
+          if [ -z "$(ls queue/$DIR/*.json 2>/dev/null)" ]; then echo "No queue/$DIR — nothing to make"; exit 0; fi
           mkdir -p out
           IFS=, read -ra S <<< "$SLOTS"
           for f in queue/$DIR/*.json; do
