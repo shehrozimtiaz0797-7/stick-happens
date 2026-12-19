@@ -64,5 +64,39 @@
     "videoId": "VJd7jGa_9b4"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "videos": [
+   {
+    "id": "2026-12-20-carolers-at-my-door",
+    "slot": 0,
+    "topic": "Go Caroling Day (Dec 20)",
+    "scene": "home",
+    "videoId": "bHVuZsktwi8"
+   },
+   {
+    "id": "2026-12-20-one-more-game",
+    "slot": 1,
+    "topic": "Winter break gaming marathon",
+    "scene": "bedroom",
+    "videoId": "mDMkHAeguN0"
+   },
+   {
+    "id": "2026-12-20-burn-off-the-cookies",
+    "slot": 2,
+    "topic": "Holiday cookies vs the gym",
+    "scene": "gym",
+    "videoId": "6KmPoex1wtU"
+   },
+   {
+    "id": "2026-12-20-screen-time-recap",
+    "slot": 3,
+    "topic": "Year-end phone screen time recap",
+    "scene": "office",
+    "videoId": "k3nwN3Zs9wo"
+   }
+  ],
+  "stats_check": "2026-12-19: 6 Shorts, 3356 views, 4 subs. Best: Secret Santa 1433, gym-in-January 1319, finals 1003; travel traffic 609 lowest of 19 Dec. Christmas/relatable office+gym+school do best; keep favouring holiday-relatable."
  }
 ]
