@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-20-one-more-game",
+ "slot": 1,
+ "topic": "Winter break gaming marathon",
+ "title": "\"Just One More Game\" On Winter Break 🎮😂 #shorts",
+ "description": "\"Just One More Game\" On Winter Break 🎮😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #gaming #comedy #relatable",
+ "tags": [
+  "gaming",
+  "winter break",
+  "one more game",
+  "video games",
+  "gamer life",
+  "holiday break",
+  "mom vs gamer",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "bedroom",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-AnaNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-AriaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Bed. *Now.* It's midnight!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "anger",
+    "react": {
+     "a": {
+      "face": "scared"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Just *one* more game, please!",
+    "face": "sad",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You said that at *six.*",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "These are *different* games.",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. *One* more. That's it.",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Deal! You're the *best!*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait… why are you *smiling?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It's an *online* tournament.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "How long is *one* game?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "sfx": "boom",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Usually ends around *spring break.*",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "shake": true,
+    "after_sfx": "drum",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}

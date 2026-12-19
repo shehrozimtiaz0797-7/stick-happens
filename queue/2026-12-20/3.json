@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-20-burn-off-the-cookies",
+ "slot": 2,
+ "topic": "Holiday cookies vs the gym",
+ "title": "How Long To Burn Off 40 Christmas Cookies? 🍪😂 #shorts",
+ "description": "How Long To Burn Off 40 Christmas Cookies? 🍪😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #gym #comedy #christmas",
+ "tags": [
+  "christmas cookies",
+  "holiday eating",
+  "gym",
+  "gym humor",
+  "treadmill",
+  "personal trainer",
+  "fitness",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "gym",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#e8413c",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#0ca678",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "I need to burn off *cookies.*",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Easy! How *many* cookies?",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Define *many.*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "More than *five?*",
+    "face": "normal",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "More than five *dozen.*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Oh. *Oh no.*",
+    "face": "shock",
+    "pose": "facepalm",
+    "shot": "close",
+    "sfx": "boom",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Just give me the *time.*",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Treadmill. *Every* day. Until...",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Until *New Year?*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Until *next* Christmas cookies.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "shake": true,
+    "after_sfx": "drum",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-20-screen-time-recap",
+ "slot": 3,
+ "topic": "Year-end phone screen time recap",
+ "title": "My Year-End Screen Time Recap Was… A Lot 📱😂 #shorts",
+ "description": "My Year-End Screen Time Recap Was… A Lot 📱😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #screentime #comedy #relatable",
+ "tags": [
+  "screen time",
+  "year in review",
+  "phone addiction",
+  "year end recap",
+  "phone humor",
+  "office humor",
+  "internet life",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "office",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "suit",
+    "shirt": "#1971c2",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-IN-PrabhatNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#e64980",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "My phone sent my *year recap!*",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "sparkle",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Ooh! What's your *screen time?*",
+    "face": "happy",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Nine hours a *day.*",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Nine hours? We work *eight!*",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "sfx": "boom",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Yes. I'm *very* efficient.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "What's your *top* app then?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "The app that *hides* my apps.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "And your top *contact?*",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "*You.* Asking if I'm working.",
+    "face": "happy",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay, are you *working?*",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Checking my *screen time*, obviously.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "shake": true,
+    "after_sfx": "drum",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}
