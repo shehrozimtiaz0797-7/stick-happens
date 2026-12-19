@@ -30,7 +30,7 @@
     "pants": "#2b2b3a",
     "x": 330,
     "voice": {
-     "free": "en-IN-PrabhatNeural",
+     "free": "en-GB-OliverNeural",
      "rate": "+0%",
      "pitch": "+0Hz"
     }
