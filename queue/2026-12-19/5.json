@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-19-cricket-expert",
+ "slot": 3,
+ "topic": "Cricket season (trending worldwide)",
+ "title": "My Friend Says He 'Totally' Knows Cricket 🏏😂 #shorts",
+ "description": "My Friend Says He 'Totally' Knows Cricket 🏏😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #cricket #friends",
+ "tags": [
+  "cricket",
+  "cricket fans",
+  "cricket rules",
+  "test match",
+  "friends",
+  "sports humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "park",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-IN-PrabhatNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#f08c00",
+    "pants": "#3b3b4f",
+    "x": 750,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Want to watch *cricket* with me?",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "wide",
+    "pause": 0.2,
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    }
+   },
+   {
+    "who": "b",
+    "say": "Sure! I *totally* know cricket.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Great. Who is *batting* right now?",
+    "face": "think",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2,
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    }
+   },
+   {
+    "who": "b",
+    "say": "The guy… holding the *bat?*",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2,
+    "mark": "sweat"
+   },
+   {
+    "who": "a",
+    "say": "Okay. What is an *over?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "When the game is *over.*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2,
+    "sfx": "ding"
+   },
+   {
+    "who": "a",
+    "say": "No! Six *balls* make one over.",
+    "face": "angry",
+    "pose": "facepalm",
+    "shot": "medium",
+    "pause": 0.2,
+    "mark": "anger",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    }
+   },
+   {
+    "who": "b",
+    "say": "Why do they need *six* balls?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "pause": 0.2,
+    "mark": "?"
+   },
+   {
+    "who": "a",
+    "say": "Forget it. A match can last…",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Ninety *minutes?* Like football?",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "*Five* days. Sometimes no winner.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "wide",
+    "pause": 0.2,
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "sfx": "boom"
+   },
+   {
+    "who": "b",
+    "say": "Cool. I'll start watching on *Friday.*",
+    "face": "smug",
+    "pose": "wave",
+    "shot": "close",
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ],
+  "lead": 0.3
+ }
+}
