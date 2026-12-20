@@ -98,5 +98,39 @@
    }
   ],
   "stats_check": "2026-12-19: 6 Shorts, 3356 views, 4 subs. Best: Secret Santa 1433, gym-in-January 1319, finals 1003; travel traffic 609 lowest of 19 Dec. Christmas/relatable office+gym+school do best; keep favouring holiday-relatable."
+ },
+ {
+  "date": "2026-12-21",
+  "videos": [
+   {
+    "id": "2026-12-21-weather-app-snow",
+    "slot": 0,
+    "topic": "Snow forecast before Christmas (white Christmas hopes)",
+    "scene": "street",
+    "videoId": null
+   },
+   {
+    "id": "2026-12-21-naughty-list-jail",
+    "slot": 1,
+    "topic": "Santa's naughty list (Christmas week)",
+    "scene": "jail",
+    "videoId": null
+   },
+   {
+    "id": "2026-12-21-ai-holiday-card",
+    "slot": 2,
+    "topic": "AI writing holiday cards / messages",
+    "scene": "cafe",
+    "videoId": null
+   },
+   {
+    "id": "2026-12-21-winter-break-homework",
+    "slot": 3,
+    "topic": "Homework over winter break (school holidays)",
+    "scene": "classroom",
+    "videoId": null
+   }
+  ],
+  "note": "Trends: pre-Christmas snowstorm/white Christmas forecasts, Christmas week, AI everywhere, schools on winter break. Avoided shopping/gift-card angles."
  }
 ]

@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-21-winter-break-homework",
+ "slot": 3,
+ "topic": "Homework over winter break (school holidays)",
+ "title": "Teacher Gave Homework Over Winter Break?! 📚😂 #shorts",
+ "description": "Teacher Gave Homework Over Winter Break?! 📚😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #school #funny",
+ "tags": [
+  "winter break",
+  "homework",
+  "school",
+  "teacher",
+  "student",
+  "christmas break",
+  "school life",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "classroom",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "suit",
+    "shirt": "#ae3ec9",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#fab005",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Happy *winter break*, everyone!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "No *homework*, right? Right?",
+    "face": "think",
+    "pose": "up",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Just *one* tiny assignment.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "How *tiny* are we talking?",
+    "face": "scared",
+    "pose": "think",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Read *twelve* chapters. Over break.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That's *more* than all year!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "And a *ten*-page essay.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "About *what?* Suffering?",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "About your *relaxing* break, silly.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Cool. Thirty essays for *you* to grade.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wait... over *my* winter break?",
+    "face": "shock",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "!",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Homework *cancelled!* Merry Christmas!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "happy",
+      "mark": "sparkle"
+     }
+    },
+    "shake": true,
+    "after_sfx": "drum",
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-21-naughty-list-jail",
+ "slot": 1,
+ "topic": "Santa's naughty list (Christmas week)",
+ "title": "Locked Up for Being on the Naughty List 🎅😂 #shorts",
+ "description": "Locked Up for Being on the Naughty List 🎅😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #christmas #funny",
+ "tags": [
+  "naughty list",
+  "santa",
+  "christmas",
+  "christmas presents",
+  "peeking at presents",
+  "jail",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "jail",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f08c00",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#495057",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-IN-PrabhatNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "So... what are *you* in for?",
+    "face": "think",
+    "pose": "think",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "*Naughty* list. Three years straight.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Whoa. What did you *do?*",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Ate the cookies *before* Santa.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Amateur. I *shook* my presents.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Shook? Did you *peek* inside?",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Just a *tiny* peek. With scissors.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Scissors?! That's *maximum* security!",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then I *rewrapped* it. Badly.",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So why are you so *calm?*",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "The present was a *key.* Bye!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "shake": true,
+    "after_sfx": "drum",
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-21-ai-holiday-card",
+ "slot": 2,
+ "topic": "AI writing holiday cards / messages",
+ "title": "I Let AI Write Our Holiday Card… Grandma Replied 🤖😂 #shorts",
+ "description": "I Let AI Write Our Holiday Card… Grandma Replied 🤖😂 #shorts\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #ai #funny",
+ "tags": [
+  "ai",
+  "chatbot",
+  "holiday card",
+  "christmas card",
+  "christmas",
+  "grandma",
+  "family",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "cafe",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#d6336c",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#0ca678",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "*AI* wrote our holiday card!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "a": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Aw, read it to *me!*",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "'Dear *valued* family member...'",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Valued? Like a *bank* email?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "'Your *love* has been received.'",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's a *delivery* notification!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait, here's the *sweet* part!",
+    "face": "happy",
+    "pose": "point",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "'Please *rate* this Christmas, five stars.'",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I already sent it to *Grandma.*",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You sent *that* to Grandma?!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Don't worry, she *replied.* Look.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "'*Unsubscribe* me from this family.'",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "sad",
+      "mark": "sweat"
+     }
+    },
+    "shake": true,
+    "after_sfx": "drum",
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}
