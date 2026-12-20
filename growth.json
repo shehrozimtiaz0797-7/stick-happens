@@ -107,30 +107,30 @@
     "slot": 0,
     "topic": "Snow forecast before Christmas (white Christmas hopes)",
     "scene": "street",
-    "videoId": null
+    "videoId": "lxiCXL0Ehno"
    },
    {
     "id": "2026-12-21-naughty-list-jail",
     "slot": 1,
     "topic": "Santa's naughty list (Christmas week)",
     "scene": "jail",
-    "videoId": null
+    "videoId": "mFVjLDdVuAo"
    },
    {
     "id": "2026-12-21-ai-holiday-card",
     "slot": 2,
     "topic": "AI writing holiday cards / messages",
     "scene": "cafe",
-    "videoId": null
+    "videoId": "XeWGvsh6u6o"
    },
    {
     "id": "2026-12-21-winter-break-homework",
     "slot": 3,
     "topic": "Homework over winter break (school holidays)",
     "scene": "classroom",
-    "videoId": null
+    "videoId": "2RRRp0SiJVY"
    }
   ],
-  "note": "Trends: pre-Christmas snowstorm/white Christmas forecasts, Christmas week, AI everywhere, schools on winter break. Avoided shopping/gift-card angles."
+  "note": "Trends: pre-Christmas snowstorm/white Christmas forecasts, Christmas week, AI everywhere, schools on winter break. Avoided shopping/gift-card angles. Slot 1 first render hit a temporary edge-tts error; re-dispatch fixed it."
  }
 ]
