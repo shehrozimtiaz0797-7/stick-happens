@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-22-christmas-family-photo",
+ "slot": 2,
+ "topic": "Taking the family Christmas photo",
+ "title": "Trying To Take ONE Nice Christmas Photo 📸😂 #shorts",
+ "description": "Trying To Take ONE Nice Christmas Photo 📸😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #familyhumor #christmas",
+ "tags": [
+  "christmas photo",
+  "family photo",
+  "family humor",
+  "mom and kid",
+  "christmas",
+  "holiday card photo",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "park",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-HollieNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#e8590c",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-AnaNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "One nice *Christmas photo*. Smile!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "angry"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I *am* smiling.",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's your *angry* face, sweetie.",
+    "face": "think",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "This is my *only* face.",
+    "face": "angry",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Think of something *happy*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay... *no school* for two weeks.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Perfect! Hold it... *hold it*...",
+    "face": "happy",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Mum, my face *hurts*.",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "One more! The *flash* was off.",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. But I want *extra* pudding.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Deal! Got it. *Beautiful*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "sfx": "pop",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Mum... that's the *selfie* camera.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ],
+  "lead": 0.3
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-22-out-of-office-already",
+ "slot": 1,
+ "topic": "Out-of-office mode before the holidays (last work days before Christmas)",
+ "title": "When Your Out-Of-Office Starts Before You Leave 🏖️😂 #shorts",
+ "description": "When Your Out-Of-Office Starts Before You Leave 🏖️😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #officehumor #holidays",
+ "tags": [
+  "out of office",
+  "office humor",
+  "work humor",
+  "holiday mode",
+  "christmas break",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy",
+  "boss and employee"
+ ],
+ "skit": {
+  "scene": "office",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "suit",
+    "shirt": "#495057",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#f59f00",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Why is your *out-of-office* already on?",
+    "face": "angry",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Holiday mode, boss. I'm *gone*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It's Tuesday. You're *right here*.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Physically, yes. Mentally? *Beach*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I need that *report* today.",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Thank you for your *message*...",
+    "face": "normal",
+    "pose": "idle",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Are you *auto-replying* out loud?!",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "medium",
+    "sfx": "boom",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I will respond on *January* fifth.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Fine. No *holiday party* for you.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "...I'm *back* from vacation, boss!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "medium",
+    "sfx": "pop",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Welcome back. The report. *Now*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "sad"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Thank you for your *message*...",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ],
+  "lead": 0.3
+ }
+}

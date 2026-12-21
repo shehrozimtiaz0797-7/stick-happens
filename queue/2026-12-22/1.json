@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-22-cat-vs-christmas-tree",
+ "slot": 0,
+ "topic": "Cat vs the Christmas tree (Christmas week)",
+ "title": "We Built A Trap To Save Our Christmas Tree 🎄🐈😂 #shorts",
+ "description": "We Built A Trap To Save Our Christmas Tree 🎄🐈😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #catsoftiktok #christmas",
+ "tags": [
+  "cat",
+  "christmas tree",
+  "cats and christmas trees",
+  "pet humor",
+  "christmas",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy",
+  "family humor"
+ ],
+ "skit": {
+  "scene": "home",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#d6336c",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-AriaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1c7ed6",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "The cat knocked the *tree* down again!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "boom",
+    "mark": "anger",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Don't worry. I built a *trap*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "A trap? For our *sweet* cat?",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "A *gentle* trap. A cardboard box.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Well, cats do *love* boxes.",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "And inside the box? A *tiny* tree.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Aww, its very *own* little tree!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So it leaves *our* tree alone.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wait... the cat is in the *box*...",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Yes! Sleeping like a *baby*.",
+    "face": "happy",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then who just knocked *our* tree down?!",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "boom",
+    "mark": "!",
+    "react": {
+     "b": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "...Oh no. The *neighbor's* cat.",
+    "face": "scared",
+    "pose": "facepalm",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ],
+  "lead": 0.3
+ }
+}

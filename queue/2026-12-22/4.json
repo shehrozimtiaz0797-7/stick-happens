@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-22-frozen-turkey-panic",
+ "slot": 3,
+ "topic": "Thawing the Christmas turkey in time (Christmas dinner prep)",
+ "title": "Christmas Dinner In 3 Days… Turkey Still Frozen 🦃😂 #shorts",
+ "description": "Christmas Dinner In 3 Days… Turkey Still Frozen 🦃😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #christmasdinner #cooking",
+ "tags": [
+  "christmas dinner",
+  "frozen turkey",
+  "thaw turkey",
+  "cooking fail",
+  "kitchen humor",
+  "christmas",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "kitchen",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "chef",
+    "shirt": "#ffffff",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Christmas dinner is in *three days*!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "boom",
+    "mark": "!",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "And the turkey is *ready*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It's still a *frozen rock*.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Easy. Use a *hair dryer*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Tried it. The *hair dryer* quit.",
+    "face": "angry",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then put it in the *sun*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I did. A *bird* tried to adopt it.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "sfx": "pop",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. I'll *hug* it all night.",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You *hero*. See you tomorrow!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Morning! Is it *thawed* yet?",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "No... but now *I'm* frozen.",
+    "face": "scared",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ],
+  "lead": 0.3
+ }
+}
