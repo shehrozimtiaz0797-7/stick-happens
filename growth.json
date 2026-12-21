@@ -132,5 +132,40 @@
    }
   ],
   "note": "Trends: pre-Christmas snowstorm/white Christmas forecasts, Christmas week, AI everywhere, schools on winter break. Avoided shopping/gift-card angles. Slot 1 first render hit a temporary edge-tts error; re-dispatch fixed it."
+ },
+ {
+  "date": "2026-12-22",
+  "videos": [
+   {
+    "id": "2026-12-22-cat-vs-christmas-tree",
+    "slot": 0,
+    "topic": "Cat vs the Christmas tree (Christmas week)",
+    "scene": "home",
+    "videoId": "MJk0JnrzNag"
+   },
+   {
+    "id": "2026-12-22-out-of-office-already",
+    "slot": 1,
+    "topic": "Out-of-office mode before the holidays (last work days before Christmas)",
+    "scene": "office",
+    "videoId": "orMEqRh6jZo"
+   },
+   {
+    "id": "2026-12-22-christmas-family-photo",
+    "slot": 2,
+    "topic": "Taking the family Christmas photo",
+    "scene": "park",
+    "videoId": "hDLmkgH-d-Q"
+   },
+   {
+    "id": "2026-12-22-frozen-turkey-panic",
+    "slot": 3,
+    "topic": "Thawing the Christmas turkey in time (Christmas dinner prep)",
+    "scene": "kitchen",
+    "videoId": "kpXPKs4RAk0"
+   }
+  ],
+  "note": "Trends: Christmas week (3 days out), Christmas dinner prep, last work days before holidays, family holiday photos, pets vs trees. New category: pets. Avoided shopping/gift-card angles.",
+  "stats_check": "2026-12-21: 15 Shorts, 10,631 views, 5 subs. Best recent: Secret Santa 1434, gym-in-January 1354, gaming winter break 1223, winter break bored 1213; 21 Dec: snow 966, homework 908, naughty list 835, AI card 569 (AI/phone weakest). 11 PM MY slot (screen time recap) got 4 views. Favour holiday-relatable family/work/school/gaming; fewer AI/phone angles."
  }
 ]
