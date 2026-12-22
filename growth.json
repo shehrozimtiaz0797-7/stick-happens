@@ -167,5 +167,39 @@
   ],
   "note": "Trends: Christmas week (3 days out), Christmas dinner prep, last work days before holidays, family holiday photos, pets vs trees. New category: pets. Avoided shopping/gift-card angles.",
   "stats_check": "2026-12-21: 15 Shorts, 10,631 views, 5 subs. Best recent: Secret Santa 1434, gym-in-January 1354, gaming winter break 1223, winter break bored 1213; 21 Dec: snow 966, homework 908, naughty list 835, AI card 569 (AI/phone weakest). 11 PM MY slot (screen time recap) got 4 views. Favour holiday-relatable family/work/school/gaming; fewer AI/phone angles."
+ },
+ {
+  "date": "2026-12-23",
+  "videos": [
+   {
+    "id": "2026-12-23-are-we-there-yet",
+    "slot": 0,
+    "topic": "Holiday road trip to grandma's (busiest Christmas travel week)",
+    "scene": "street",
+    "videoId": "IBHEc5PhEiU"
+   },
+   {
+    "id": "2026-12-23-five-layers-of-winter",
+    "slot": 1,
+    "topic": "Bundling up in five layers for the cold snap / white Christmas weather",
+    "scene": "plain",
+    "videoId": "6PukuR9XEu8"
+   },
+   {
+    "id": "2026-12-23-new-year-gym-head-start",
+    "slot": 2,
+    "topic": "Starting New Year resolutions early at the gym (resolution season)",
+    "scene": "gym",
+    "videoId": "W_C6XSvrCkc"
+   },
+   {
+    "id": "2026-12-23-fantasy-playoff-panic",
+    "slot": 3,
+    "topic": "Fantasy football playoff week panic (fantasy league playoffs)",
+    "scene": "cafe",
+    "videoId": "sx9vLtmA7F0"
+   }
+  ],
+  "note": "Trends: busiest Christmas travel season in 20 years, cold snap/winter weather checks, New Year resolution season, fantasy football playoff week. New categories: travel, sports. Avoided shopping/gift-card angles. Slot 1 first render hit a temporary edge-tts error; re-dispatch fixed it."
  }
 ]
