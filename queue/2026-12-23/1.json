@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-23-are-we-there-yet",
+ "slot": 0,
+ "topic": "Holiday road trip to grandma's (busiest Christmas travel week)",
+ "title": "\"Are We There Yet?\" The Christmas Road Trip Edition 🚗🎄😂 #shorts",
+ "description": "\"Are We There Yet?\" The Christmas Road Trip Edition 🚗🎄😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #roadtrip #christmas",
+ "tags": [
+  "road trip",
+  "are we there yet",
+  "christmas travel",
+  "holiday travel",
+  "family road trip",
+  "kids",
+  "dad jokes",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "street",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f59f00",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-AnaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1971c2",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Dad! Are we *there* yet?!",
+    "face": "angry",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "boing",
+    "mark": "!",
+    "react": {
+     "b": {
+      "face": "sad"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "We left the house *two* minutes ago.",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Grandma's house is *so* far!",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Six hours. Please be *patient*.",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Okay. I will count to *six* hours.",
+    "face": "happy",
+    "pose": "point",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait... out *loud*?",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "One... two... *three*...",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "sfx": "tick",
+    "react": {
+     "b": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine! I'll drive *faster*!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Yay! Are we there *now*?",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Actually... yes! We're *here*!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wait... this is *our* house.",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I forgot the *presents*. Again.",
+    "face": "scared",
+    "pose": "facepalm",
+    "shot": "wide",
+    "mark": "sweat",
+    "react": {
+     "a": {
+      "face": "shock"
+     }
+    },
+    "after_sfx": "drum",
+    "shake": true,
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}

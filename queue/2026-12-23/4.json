@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-23-fantasy-playoff-panic",
+ "slot": 3,
+ "topic": "Fantasy football playoff week panic (fantasy league playoffs)",
+ "title": "My Fantasy Team Needed ONE Point In The Playoffs 🏈😂 #shorts",
+ "description": "My Fantasy Team Needed ONE Point In The Playoffs 🏈😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #fantasyfootball #playoffs",
+ "tags": [
+  "fantasy football",
+  "fantasy playoffs",
+  "football fan",
+  "sports fan",
+  "playoffs",
+  "fantasy league",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "cafe",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#ae3ec9",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-1%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "I need *one* point to win the playoffs!",
+    "face": "scared",
+    "pose": "up",
+    "shot": "wide",
+    "mark": "sweat",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "It's a *pretend* team. Relax.",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Pretend? I've *coached* them all year!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You picked them from your *couch*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Shh! My kicker is *kicking* now!",
+    "face": "scared",
+    "pose": "think",
+    "shot": "close",
+    "sfx": "tick",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Do you even know his *name*?",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I call him *buddy*. He's family.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay... did buddy *score*?",
+    "face": "normal",
+    "pose": "idle",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "YES! We *won*! I'm a champion!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "sfx": "pop",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So what's the *prize*?",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I get to buy *everyone* dinner.",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait... the *winner* pays?!",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "a": {
+      "face": "sad",
+      "mark": "sweat"
+     }
+    },
+    "after_sfx": "drum",
+    "shake": true,
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}

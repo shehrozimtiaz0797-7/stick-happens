@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-23-new-year-gym-head-start",
+ "slot": 2,
+ "topic": "Starting New Year resolutions early at the gym (resolution season)",
+ "title": "Starting My New Year Resolution EARLY 💪😂 #shorts",
+ "description": "Starting My New Year Resolution EARLY 💪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #gym #newyearsresolution",
+ "tags": [
+  "new year resolution",
+  "gym",
+  "gym humor",
+  "fitness",
+  "new year new me",
+  "workout",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "gym",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#e64980",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-GB-HollieNeural",
+     "rate": "-1%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "I'm starting my resolution *early* this year!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "sparkle",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Before *January*? I'm impressed!",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "New year, new *me*. Starting today.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So what's the *workout* plan?",
+    "face": "happy",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "First, I warm up with a *selfie*.",
+    "face": "smug",
+    "pose": "wave",
+    "shot": "close",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then lifting? *Running*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then I post the *selfie*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That's... not *exercise*.",
+    "face": "angry",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "My thumb is very *strong* now.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay, but when do you *train*?",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "January first! Like a *normal* person.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So you came early just to *rest*?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "mark": "!",
+    "react": {
+     "a": {
+      "face": "smug",
+      "mark": "sweat"
+     }
+    },
+    "after_sfx": "drum",
+    "shake": true,
+    "pause": 0.2
+   }
+  ],
+  "lead": 0.3
+ }
+}
