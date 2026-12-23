@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-24-board-game-night",
+ "slot": 3,
+ "topic": "Family Christmas Eve board game night gets competitive",
+ "title": "Christmas Eve Board Game Night Gets Out Of Hand 🎲😂 #shorts",
+ "description": "Christmas Eve Board Game Night Gets Out Of Hand 🎲😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #gamenight #family",
+ "tags": [
+  "board game night",
+  "family game night",
+  "christmas eve",
+  "family comedy",
+  "siblings",
+  "game night",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "home",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#0c8599",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-HollieNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#e03131",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Rule one: you *never* flip the board.",
+    "face": "angry",
+    "pose": "point",
+    "shot": "wide",
+    "mark": "anger",
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Why? That was *1* time, 2 years ago.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You flipped it *twice* that night.",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The dice were *clearly* cheating.",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Okay. Your turn. Roll *nicely*.",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Double *six*! I'm winning!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "sfx": "pop",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You landed on *my* hotel.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "How much do I *owe*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Two thousand. And your *dignity*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. I promise I *won't* flip the board.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wow. I'm so *proud* of you.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I'm flipping the *whole* table!",
+    "face": "angry",
+    "pose": "up",
+    "shot": "wide",
+    "mark": "anger",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ],
+  "lead": 0.3
+ }
+}

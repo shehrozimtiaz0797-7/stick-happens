@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-24-who-ate-santas-cookies",
+ "slot": 0,
+ "topic": "Christmas Eve: cookies left for Santa vanish (the dog did it)",
+ "title": "Who Ate Santa's Cookies? The Evidence Says… 🐕🍪😂 #shorts",
+ "description": "Who Ate Santa's Cookies? The Evidence Says… 🐕🍪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #christmaseve #dogs",
+ "tags": [
+  "christmas eve",
+  "cookies for santa",
+  "santa",
+  "dog",
+  "dog funny",
+  "pets",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "kitchen",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f08c00",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#2b8a3e",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "You ate all *10* of Santa's cookies?!",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "boom",
+    "mark": "!",
+    "react": {
+     "b": {
+      "face": "scared"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "*Never*! Maybe Santa came early?",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It's 7 PM. Not *that* early.",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Maybe he had a *busy* route.",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then why are there *crumbs* everywhere?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Santa's a *messy* eater. Classic.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "And *paw prints* to the couch?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "!",
+    "sfx": "pop",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Reindeer get *hungry* too!",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "The *dog* is asleep on the plate.",
+    "face": "angry",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay, fine. The dog *ate* them.",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "And Santa's *milk*? Also the dog?",
+    "face": "think",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dogs can't have milk. I *protected* him.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ],
+  "lead": 0.3
+ }
+}

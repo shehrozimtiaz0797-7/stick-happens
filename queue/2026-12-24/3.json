@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-24-christmas-eve-meeting",
+ "slot": 2,
+ "topic": "Work: boss books a meeting on Christmas Eve (this meeting could've been an email)",
+ "title": "Boss Called A Meeting On Christmas Eve… For THIS? 💼😂 #shorts",
+ "description": "Boss Called A Meeting On Christmas Eve… For THIS? 💼😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #officehumor #christmaseve",
+ "tags": [
+  "christmas eve",
+  "office humor",
+  "work meeting",
+  "boss",
+  "this meeting could have been an email",
+  "work life",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "office",
+  "end_shot": "wide",
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#1971c2",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-IN-PrabhatNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "suit",
+    "shirt": "#c2255c",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-AriaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Can you join a *5 PM* meeting tonight?",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "a": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "*Never*! Why on Christmas Eve?",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Just *fifteen* minutes. Super quick.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Last 'quick' one took *three* hours.",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "This time I made an *agenda*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Fine. What's on the *agenda*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Item one: planning *next year's* meetings.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "A meeting... about *more* meetings?",
+    "face": "shock",
+    "pose": "facepalm",
+    "shot": "close",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Item two: who brought the *cookies*.",
+    "face": "happy",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Is there *anything* important?",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Item three: you're *off* till January!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "sparkle",
+    "react": {
+     "a": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "...You could have just *emailed* that!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "wide",
+    "mark": "anger",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ],
+  "lead": 0.3
+ }
+}
