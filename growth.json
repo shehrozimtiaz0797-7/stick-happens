@@ -253,7 +253,8 @@
      "Dave",
      "Kevin"
     ],
-    "hook_score": 71
+    "hook_score": 71,
+    "videoId": "cu_sAF_eYeg"
    },
    {
     "id": "2026-12-25-dave-builds-the-bike",
@@ -264,7 +265,8 @@
      "Dave",
      "Kevin"
     ],
-    "hook_score": 71
+    "hook_score": 71,
+    "videoId": "DSAGw-Lnykg"
    },
    {
     "id": "2026-12-25-christmas-jail",
@@ -274,7 +276,8 @@
     "characters": [
      "one-off"
     ],
-    "hook_score": 64
+    "hook_score": 64,
+    "videoId": "64jUOT-hYeY"
    },
    {
     "id": "2026-12-25-diet-after-christmas-lunch",
@@ -284,7 +287,8 @@
     "characters": [
      "one-off"
     ],
-    "hook_score": 68
+    "hook_score": 68,
+    "videoId": "twTDsxUd07k"
    }
   ],
   "note": "Day 1 of recurring characters Dave (orange, GuyNeural) and Kevin (teal, EricNeural, scale 1.15); characters.json created. Trends: Christmas Day, least-snowy/record-warm Christmas in 20 years (super El Nino), Christmas morning gifts/assembly, food coma, New Year resolution season. Scenes avoid 24 Dec's kitchen/bedroom/office/home."
