@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-25-christmas-jail",
+ "slot": 2,
+ "topic": "Opening presents early on Christmas (Christmas morning gift chaos)",
+ "title": "Locked Up On Christmas… For THIS? 🎁😂 #shorts",
+ "description": "Locked Up On Christmas… For THIS? 🎁😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #christmas #christmasmorning",
+ "tags": [
+  "christmas",
+  "christmas morning",
+  "opening presents",
+  "presents early",
+  "christmas gifts",
+  "holiday humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "jail",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#e03131",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-IN-PrabhatNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "You'll *never* guess why I'm locked up.",
+    "face": "sad",
+    "pose": "idle",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Rookie. What did you do on *Christmas*?",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I opened *one* present early.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "One? That's *barely* a crime.",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then I shook the *rest* to guess.",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Shaking is *legal*, kid.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then re-taped them... *badly*.",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay, that's just *sloppy*.",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "So what did *you* do?",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I swapped *all* the name tags.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's *it*? Small mix-up!",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Grandma got the *drone*. She's still *up there*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "after_sfx": "drum",
+    "shake": true,
+    "pause": 0.2
+   }
+  ]
+ }
+}

@@ -240,5 +240,53 @@
   ],
   "note": "Trends: Christmas Eve (NORAD Santa tracker night, cookies for Santa), last workday before the break, family board game night. Pets again after the cat-vs-tree hit. Avoided shopping/gift-card angles. Hooks rewritten with you/number/never until all >=55.",
   "stats_check": "2026-12-23 (stick stats): 23 videos, 20,300 views, 18 subs. Best: cat-vs-Christmas-tree trap 2,830 (pets+home). Others 22-23 Dec: road trip 997, frozen turkey 937, 5 layers 913, out-of-office 905, photo 831. Favour pets and family-at-home holiday skits."
+ },
+ {
+  "date": "2026-12-25",
+  "videos": [
+   {
+    "id": "2026-12-25-dave-makes-snow",
+    "slot": 0,
+    "topic": "Record-warm, nearly snowless Christmas: Dave fakes a white Christmas with flour",
+    "scene": "plain",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 71
+   },
+   {
+    "id": "2026-12-25-dave-builds-the-bike",
+    "slot": 1,
+    "topic": "Christmas morning: Dave assembles the bike without instructions",
+    "scene": "park",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 71
+   },
+   {
+    "id": "2026-12-25-christmas-jail",
+    "slot": 2,
+    "topic": "Opening presents early / Christmas morning gift chaos",
+    "scene": "jail",
+    "characters": [
+     "one-off"
+    ],
+    "hook_score": 64
+   },
+   {
+    "id": "2026-12-25-diet-after-christmas-lunch",
+    "slot": 3,
+    "topic": "Christmas lunch food coma + 'diet starts in January' (resolution season)",
+    "scene": "cafe",
+    "characters": [
+     "one-off"
+    ],
+    "hook_score": 68
+   }
+  ],
+  "note": "Day 1 of recurring characters Dave (orange, GuyNeural) and Kevin (teal, EricNeural, scale 1.15); characters.json created. Trends: Christmas Day, least-snowy/record-warm Christmas in 20 years (super El Nino), Christmas morning gifts/assembly, food coma, New Year resolution season. Scenes avoid 24 Dec's kitchen/bedroom/office/home."
  }
 ]
