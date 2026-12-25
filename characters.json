@@ -1,4 +1,5 @@
 {
+ "read_first": "Before choosing topics read the newest 'Stick Happens' ideas in https://raw.githubusercontent.com/shehrozimtiaz0797-7/empire-maps-pipeline/main/competitors/ideas.md (competitor watcher, updated daily). Learn the topic and hook type only, never copy.",
  "note": "Recurring main characters of Stick Happens (from 25 Dec 2026). Keep names, shirt colors, voices and personalities fixed. At least 2 of 4 daily skits star Dave and/or Kevin; titles start 'Dave ' or 'Kevin ' where natural; description adds 'More Dave & Kevin every day on Stick Happens.' Review on 1 Jan 2027 (48 h views, stats.json key 'stick').",
  "main": {
   "dave": {
