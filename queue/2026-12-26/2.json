@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-26-dave-smart-home",
+ "slot": 1,
+ "topic": "New smart-home gadgets from Christmas: Dave sets it up himself and forgets the password",
+ "title": "Dave Set Up The Smart Home All By Himself 🏠😂 #shorts",
+ "description": "Dave Set Up The Smart Home All By Himself 🏠😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #smarthome #davekevin",
+ "tags": [
+  "dave and kevin",
+  "smart home",
+  "new gadgets",
+  "forgot password",
+  "tech fails",
+  "dad fails",
+  "dad vs technology",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "home",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Kevin, you'll *never* touch a light switch again!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then why are *all* the lights blinking?",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That means it's *thinking*. Watch this.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Hey house, turn on the *TV*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, it just turned on the *oven*.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Close enough. It's still *learning*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay. What's the *password*?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I made it super *secure*.",
+    "face": "smug",
+    "pose": "think",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So you *wrote* it down?",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Nope. I *forgot* it.",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "sweat",
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Relax. I *reset* it already.",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Now the house only obeys *me*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "after_sfx": "drum",
+    "shake": true,
+    "pause": 0.2
+   }
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-26-dave-eats-all-leftovers",
+ "slot": 0,
+ "topic": "Day after Christmas: fridge full of leftovers, Dave's one-giant-sandwich plan",
+ "title": "Dave's Genius Plan To Finish ALL The Leftovers 🥪😂 #shorts",
+ "description": "Dave's Genius Plan To Finish ALL The Leftovers 🥪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #leftovers #davekevin",
+ "tags": [
+  "dave and kevin",
+  "christmas leftovers",
+  "leftovers",
+  "boxing day",
+  "day after christmas",
+  "dad fails",
+  "dad jokes",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "kitchen",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Kevin, you'll *never* see leftovers again.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, how? There are *9* containers in there.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Easy. One sandwich. *Everything* inside.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait, you put *pie* in there?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Pie is just *sweet* bread.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That's not how *bread* works.",
+    "face": "think",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Genius never follows *rules*, son.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Your mouth won't open *that* wide.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Watch and *learn*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "*Done*. Zero leftovers. You're welcome!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Cool. Grandma's at the *door*.",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "She brought *six* more trays.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "after_sfx": "drum",
+    "shake": true,
+    "pause": 0.2
+   }
+  ]
+ }
+}

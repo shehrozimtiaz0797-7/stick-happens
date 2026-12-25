@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-26-what-day-is-it",
+ "slot": 2,
+ "topic": "The week between Christmas and New Year: nobody knows what day it is",
+ "title": "Nobody Knows What Day It Is This Week 📅😂 #shorts",
+ "description": "Nobody Knows What Day It Is This Week 📅😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #whatdayisit #officehumor",
+ "tags": [
+  "what day is it",
+  "twixmas",
+  "week after christmas",
+  "holiday week",
+  "office humor",
+  "work memes",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "office",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#e64980",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "suit",
+    "x": 750,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Why am I the *only* one at work?",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "wide",
+    "mark": "?",
+    "sfx": "pop",
+    "react": {
+     "a": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You lost track too? Nobody knows the *day*.",
+    "face": "happy",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Is today Monday or *Friday*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "*Yes*.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That's not an *answer*!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I've had pie for *breakfast* all week.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The boss said the *deadline* is today!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Okay. And what's *today*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "My calendar says... *Thursday*?",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That calendar is from *last* year.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So I *missed* the deadline?",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "sweat",
+    "sfx": "boom",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "No. The office is closed till *January*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "after_sfx": "drum",
+    "shake": true,
+    "pause": 0.2
+   }
+  ]
+ }
+}

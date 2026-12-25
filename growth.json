@@ -292,5 +292,50 @@
    }
   ],
   "note": "Day 1 of recurring characters Dave (orange, GuyNeural) and Kevin (teal, EricNeural, scale 1.15); characters.json created. Trends: Christmas Day, least-snowy/record-warm Christmas in 20 years (super El Nino), Christmas morning gifts/assembly, food coma, New Year resolution season. Scenes avoid 24 Dec's kitchen/bedroom/office/home."
+ },
+ {
+  "date": "2026-12-26",
+  "videos": [
+   {
+    "id": "2026-12-26-dave-eats-all-leftovers",
+    "slot": 0,
+    "topic": "Day after Christmas: fridge full of leftovers, Dave's one-giant-sandwich plan",
+    "scene": "kitchen",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 58
+   },
+   {
+    "id": "2026-12-26-dave-smart-home",
+    "slot": 1,
+    "topic": "New smart-home gadgets from Christmas: Dave sets it up himself and forgets the password",
+    "scene": "home",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 55
+   },
+   {
+    "id": "2026-12-26-what-day-is-it",
+    "slot": 2,
+    "topic": "The week between Christmas and New Year: nobody knows what day it is",
+    "scene": "office",
+    "characters": [],
+    "hook_score": 55
+   },
+   {
+    "id": "2026-12-26-grandma-beats-me",
+    "slot": 3,
+    "topic": "New video game from Christmas: teaching Grandma to play, she wins",
+    "scene": "bedroom",
+    "characters": [],
+    "hook_score": 55
+   }
+  ],
+  "note": "Day 2 of Dave & Kevin (slots 0-1). Trends: day after Christmas / Boxing Day leftovers, new smart-home gadgets & forgotten passwords (brain trends), the 'what day is it' week between Christmas and New Year (Twixmas memes), new video games from Christmas. Scenes kitchen/home/office/bedroom avoid 25 Dec's plain/park/jail/cafe. No shopping angles.",
+  "stats_check": "2026-12-25 (stick stats): 31 videos, 25,652 views, 23 subs. Early Dave & Kevin: bike 788, white-Christmas 448 (first hours); one-offs 25 Dec: jail 289, diet 192. Late 23 Dec slots (gym 163, fantasy 123) weakest; family/home holiday skits stay best (catch-Santa 917, road trip 1015, 5 layers 1017)."
  }
 ]

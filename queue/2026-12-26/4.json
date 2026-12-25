@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-26-grandma-beats-me",
+ "slot": 3,
+ "topic": "New video game from Christmas: teaching Grandma to play, she wins",
+ "title": "I Taught Grandma My New Video Game. Big Mistake 🎮😂 #shorts",
+ "description": "I Taught Grandma My New Video Game. Big Mistake 🎮😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #gaming #grandma",
+ "tags": [
+  "grandma gamer",
+  "video games",
+  "new game",
+  "gaming",
+  "christmas holidays",
+  "family comedy",
+  "gamer humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "bedroom",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#1971c2",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+15Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#ae3ec9",
+    "pants": "#495057",
+    "x": 750,
+    "scale": 0.95,
+    "voice": {
+     "free": "en-GB-HollieNeural",
+     "rate": "-4%",
+     "pitch": "-10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Grandma, you'll *never* beat me at this.",
+    "face": "happy",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Which button makes the little man *jump*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "The *green* one. I'll go easy.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Ooh! Now he's *flying*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's just beginner's *luck*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Why is your guy *lying* down?",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wait, you *knocked* me out?!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I pressed *everything* at once, dear.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's not a real *strategy*!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then why does it say *winner*?",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "sparkle",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Okay... best of *three*, Grandma?",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Later. I'm beating your *friends* online.",
+    "face": "smug",
+    "pose": "wave",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "after_sfx": "drum",
+    "shake": true,
+    "pause": 0.2
+   }
+  ]
+ }
+}
