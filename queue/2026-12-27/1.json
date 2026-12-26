@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-27-dave-resolutions-early",
+ "slot": 0,
+ "topic": "New Year's resolutions season: Dave tries to finish a whole year of gym in one day",
+ "title": "Dave Tried To Finish His Resolutions Before January 💪😂 #shorts",
+ "description": "Dave Tried To Finish His Resolutions Before January 💪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #newyearsresolution #davekevin",
+ "tags": [
+  "dave and kevin",
+  "new years resolutions",
+  "new year 2027",
+  "gym fail",
+  "dad fails",
+  "resolution fail",
+  "fitness humor",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "gym",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Kevin, I'll finish my resolutions *before* January!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, you never last *2* days. How?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Watch me. A whole year of gym, *today*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That's *365* workouts in one day.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Already did *three hundred* push-ups.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You did *three*. I was counting.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Big ones count *extra*, son.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "And resolution two? *No* snacks?",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "January me will *handle* that.",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Kevin... I can't lift my *arms*.",
+    "face": "scared",
+    "pose": "idle",
+    "shot": "close",
+    "mark": "sweat",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then you can't reach the *snacks*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Two resolutions *done*. Proud of you.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

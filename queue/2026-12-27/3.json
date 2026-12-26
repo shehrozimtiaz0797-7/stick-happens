@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-27-ai-wrote-my-resolutions",
+ "slot": 2,
+ "topic": "AI + New Year's resolutions: asking AI to write your resolutions and it gets personal",
+ "title": "AI Wrote My New Year's Resolutions. It Got Personal 🤖😂 #shorts",
+ "description": "AI Wrote My New Year's Resolutions. It Got Personal 🤖😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #ai #newyearsresolution",
+ "tags": [
+  "ai",
+  "chatbot",
+  "new years resolutions",
+  "new year 2027",
+  "ai fail",
+  "friends",
+  "group chat",
+  "tech humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "cafe",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#343a40",
+    "x": 750,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Never let AI pick your *resolutions*.",
+    "face": "scared",
+    "pose": "facepalm",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Why? What did it tell *you*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Number one: *less* time on your phone.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fair. What's number *two*?",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Stop asking AI to make your *decisions*.",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wow. It's *firing* itself.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Number three: get *new* friends.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Rude! It doesn't even *know* me.",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It read our group *chat*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Give me that *list*.",
+    "face": "angry",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Number four: 'Especially the one *reading* this.'",
+    "face": "shock",
+    "pose": "idle",
+    "shot": "close",
+    "mark": "!",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

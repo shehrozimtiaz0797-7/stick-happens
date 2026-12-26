@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-27-christmas-puppy-training",
+ "slot": 3,
+ "topic": "New Christmas puppy: owner swears it will be trained by New Year",
+ "title": "Training My Christmas Puppy… Who's Training Who? 🐶😂 #shorts",
+ "description": "Training My Christmas Puppy… Who's Training Who? 🐶😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #puppy #dogtraining",
+ "tags": [
+  "puppy training",
+  "new puppy",
+  "christmas puppy",
+  "dog owner",
+  "dog training fail",
+  "pets",
+  "dog humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "park",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#e64980",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#495057",
+    "pants": "#212529",
+    "x": 750,
+    "voice": {
+     "free": "en-IN-PrabhatNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "My puppy will be *trained* before New Year!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "How? You got him *2* days ago.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Watch this. Buddy, *sit*!",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "He's... *lying* down.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's advanced *sitting*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay. Tell him to *fetch*.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Buddy, fetch the *ball*!",
+    "face": "happy",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "He's asleep on the *ball*.",
+    "face": "think",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "And I give him a *treat*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "He did nothing. You still *paid* him.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "He's not trained. *You* are.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

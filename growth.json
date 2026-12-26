@@ -341,5 +341,49 @@
   ],
   "note": "Day 2 of Dave & Kevin (slots 0-1). Trends: day after Christmas / Boxing Day leftovers, new smart-home gadgets & forgotten passwords (brain trends), the 'what day is it' week between Christmas and New Year (Twixmas memes), new video games from Christmas. Scenes kitchen/home/office/bedroom avoid 25 Dec's plain/park/jail/cafe. No shopping angles.",
   "stats_check": "2026-12-25 (stick stats): 31 videos, 25,652 views, 23 subs. Early Dave & Kevin: bike 788, white-Christmas 448 (first hours); one-offs 25 Dec: jail 289, diet 192. Late 23 Dec slots (gym 163, fantasy 123) weakest; family/home holiday skits stay best (catch-Santa 917, road trip 1015, 5 layers 1017)."
+ },
+ {
+  "date": "2026-12-27",
+  "videos": [
+   {
+    "id": "2026-12-27-dave-resolutions-early",
+    "slot": 0,
+    "topic": "New Year's resolutions season: Dave tries to finish a whole year of gym in one day",
+    "scene": "gym",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 64
+   },
+   {
+    "id": "2026-12-27-dave-beats-snowstorm",
+    "slot": 1,
+    "topic": "Post-Christmas winter storm: Dave's 'genius' plan to clear the snow",
+    "scene": "street",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 59
+   },
+   {
+    "id": "2026-12-27-ai-wrote-my-resolutions",
+    "slot": 2,
+    "topic": "AI + New Year's resolutions: asking AI to write your resolutions and it gets personal",
+    "scene": "cafe",
+    "characters": [],
+    "hook_score": 64
+   },
+   {
+    "id": "2026-12-27-christmas-puppy-training",
+    "slot": 3,
+    "topic": "New Christmas puppy: owner swears it will be trained by New Year",
+    "scene": "park",
+    "characters": [],
+    "hook_score": 59
+   }
+  ],
+  "note": "Day 3 of Dave & Kevin (slots 0-1). Trends: New Year's resolution season (competitor watcher: 'Dave's resolutions, each broken faster'), post-Christmas US winter storms / flight chaos, AI asking-for-chores (brain trends) + resolutions, new Christmas puppies. Scenes gym/street/cafe/park avoid 26 Dec's kitchen/home/office/bedroom. No shopping angles. Next stats check 29 Dec."
  }
 ]
