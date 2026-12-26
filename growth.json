@@ -354,7 +354,8 @@
      "Dave",
      "Kevin"
     ],
-    "hook_score": 64
+    "hook_score": 64,
+    "videoId": "UVqjg4fWN3s"
    },
    {
     "id": "2026-12-27-dave-beats-snowstorm",
@@ -365,7 +366,8 @@
      "Dave",
      "Kevin"
     ],
-    "hook_score": 59
+    "hook_score": 59,
+    "videoId": "QK4k4QsIXh8"
    },
    {
     "id": "2026-12-27-ai-wrote-my-resolutions",
@@ -373,17 +375,20 @@
     "topic": "AI + New Year's resolutions: asking AI to write your resolutions and it gets personal",
     "scene": "cafe",
     "characters": [],
-    "hook_score": 64
+    "hook_score": 64,
+    "videoId": "OdVbmzu2Csk"
    },
    {
     "id": "2026-12-27-christmas-puppy-training",
     "slot": 3,
-    "topic": "New Christmas puppy: owner swears it will be trained by New Year",
+    "topic": "New Christmas puppy: owner swears it will be trained by New Year (voice b switched to ChristopherNeural)",
     "scene": "park",
     "characters": [],
-    "hook_score": 59
+    "hook_score": 59,
+    "videoId": "NtOZg047db0"
    }
   ],
-  "note": "Day 3 of Dave & Kevin (slots 0-1). Trends: New Year's resolution season (competitor watcher: 'Dave's resolutions, each broken faster'), post-Christmas US winter storms / flight chaos, AI asking-for-chores (brain trends) + resolutions, new Christmas puppies. Scenes gym/street/cafe/park avoid 26 Dec's kitchen/home/office/bedroom. No shopping angles. Next stats check 29 Dec."
+  "note": "Day 3 of Dave & Kevin (slots 0-1). Trends: New Year's resolution season (competitor watcher: 'Dave's resolutions, each broken faster'), post-Christmas US winter storms / flight chaos, AI asking-for-chores (brain trends) + resolutions, new Christmas puppies. Scenes gym/street/cafe/park avoid 26 Dec's kitchen/home/office/bedroom. No shopping angles. Next stats check 29 Dec.",
+  "issue": "en-IN-PrabhatNeural failed 3 times on edge-tts (ConnectionClosedBeforeAudio) on 26 Dec; puppy skit re-voiced with ChristopherNeural, uploaded on 4th dispatch. Avoid Prabhat until it is reliable."
  }
 ]
