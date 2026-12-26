@@ -28,7 +28,11 @@ def main(spec_path, video, when):
         if at - dt.datetime.now(dt.timezone.utc) > dt.timedelta(minutes=20):
             status = {'privacyStatus': 'private', 'publishAt': at.strftime('%Y-%m-%dT%H:%M:%SZ'), 'selfDeclaredMadeForKids': False,
                       'containsSyntheticMedia': False}
-    meta = {'snippet': {'title': spec['title'][:100], 'description': spec['description'], 'tags': spec.get('tags', [])[:15],
+    tags_ = spec.get('tags', [])[:15]
+    try:   # 26 Dec: also what people search worldwide now
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import searched; tags_ = searched.plus(tags_, ['stickman comedy', 'stickman animation', 'funny animation shorts', 'funny shorts'])
+    except Exception as e: print('own tags only:', e)
+    meta = {'snippet': {'title': spec['title'][:100], 'description': spec['description'], 'tags': tags_,
                         'categoryId': '23', 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'}, 'status': status}
     size = os.path.getsize(video)
     r = api('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', tok,
