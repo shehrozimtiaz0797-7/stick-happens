@@ -390,5 +390,49 @@
   ],
   "note": "Day 3 of Dave & Kevin (slots 0-1). Trends: New Year's resolution season (competitor watcher: 'Dave's resolutions, each broken faster'), post-Christmas US winter storms / flight chaos, AI asking-for-chores (brain trends) + resolutions, new Christmas puppies. Scenes gym/street/cafe/park avoid 26 Dec's kitchen/home/office/bedroom. No shopping angles. Next stats check 29 Dec.",
   "issue": "en-IN-PrabhatNeural failed 3 times on edge-tts (ConnectionClosedBeforeAudio) on 26 Dec; puppy skit re-voiced with ChristopherNeural, uploaded on 4th dispatch. Avoid Prabhat until it is reliable."
+ },
+ {
+  "date": "2026-12-28",
+  "videos": [
+   {
+    "id": "2026-12-28-dave-countdown-early",
+    "slot": 0,
+    "topic": "New Year's Eve countdown: Dave is so scared of sleeping through midnight he starts the countdown 4 days early",
+    "scene": "home",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 61
+   },
+   {
+    "id": "2026-12-28-dave-viral-dance",
+    "slot": 1,
+    "topic": "Viral 'hmph' dance trend (kick, stomp, cross arms, hmph): Dave tries it in Kevin's room to go viral",
+    "scene": "bedroom",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 58
+   },
+   {
+    "id": "2026-12-28-everyone-out-of-office",
+    "slot": 2,
+    "topic": "The week between Christmas and New Year: everybody at work is 'out of office', even in person",
+    "scene": "office",
+    "characters": [],
+    "hook_score": 56
+   },
+   {
+    "id": "2026-12-28-jail-year-recap",
+    "slot": 3,
+    "topic": "End-of-year 'your year recap' stats everyone is posting: a prisoner gets his year recap from the guard",
+    "scene": "jail",
+    "characters": [],
+    "hook_score": 56
+   }
+  ],
+  "note": "Day 4 of Dave & Kevin (slots 0-1). Trends: New Year's Eve countdown (competitor watcher: 'that one friend on NYE starts the countdown too early'), viral 'hmph' dance trend (Fast Company 22 Dec, TikTok), the out-of-office week between Christmas and New Year, end-of-year 'year recap' posts. Scenes home/bedroom/office/jail avoid 27 Dec's gym/street/cafe/park. No shopping angles; Prabhat avoided. Prisoner shirt grey (orange stays Dave's). Next stats check 29 Dec."
  }
 ]

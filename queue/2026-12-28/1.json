@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-28-dave-countdown-early",
+ "slot": 0,
+ "topic": "New Year's Eve countdown: Dave is so scared of sleeping through midnight he starts the countdown 4 days early",
+ "title": "Dave Started The New Year Countdown 4 Days Early ⏰😂 #shorts",
+ "description": "Dave Started The New Year Countdown 4 Days Early ⏰😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #newyearseve #davekevin",
+ "tags": [
+  "dave and kevin",
+  "new years eve",
+  "new year 2027",
+  "countdown",
+  "dad fails",
+  "new year countdown",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "home",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "This year I *won't* sleep before midnight!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You fell *asleep* at 9 last year. How?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's why I'm counting down *now*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, it's *December* twenty-eighth.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "*Ten*! Nine! Eight!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You have *four* whole days left.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "So I'll count *really*, really slowly.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Mom says dinner is *ready*.",
+    "face": "think",
+    "pose": "wave",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Can't stop now, son! *Seven*!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Six... five... *four*...",
+    "face": "sad",
+    "pose": "idle",
+    "shot": "medium",
+    "mark": "sweat",
+    "sfx": "tick",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Three... *two*...",
+    "face": "sad",
+    "pose": "idle",
+    "shot": "close",
+    "sfx": "boing",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Asleep before midnight. *Four* days early.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "sad",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

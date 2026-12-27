@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-28-jail-year-recap",
+ "slot": 3,
+ "topic": "End-of-year 'your year recap' stats everyone is posting: a prisoner gets his year recap from the guard",
+ "title": "I Got My 2026 Year Recap… In Jail 📊😂 #shorts",
+ "description": "I Got My 2026 Year Recap… In Jail 📊😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #yearinreview #2026recap",
+ "tags": [
+  "year recap",
+  "year in review",
+  "2026 recap",
+  "end of year",
+  "jail comedy",
+  "prison humor",
+  "new year 2027",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "jail",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "police",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-HollieNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "prisoner",
+    "shirt": "#868e96",
+    "pants": "#868e96",
+    "x": 750,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Inmate! Your 2026 *year recap* is here!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "happy"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Ooh! How far did I *travel*?",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Not far. Top destination: *cell* four.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Three hundred sixty-five days *straight*?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You're in the *top* one percent!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "What was my top *song*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "The *jingle* of my keys.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "My most visited *friend*?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Your *cellmate*. Every single day.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "And big news: early *release* in January!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "sfx": "whoosh",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "January? But that breaks my *streak*!",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Guard, add one more *year*. Please.",
+    "face": "sad",
+    "pose": "up",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

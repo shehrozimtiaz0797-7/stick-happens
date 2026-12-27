@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-28-everyone-out-of-office",
+ "slot": 2,
+ "topic": "The week between Christmas and New Year: everybody at work is 'out of office', even in person",
+ "title": "When Everyone Is 'Out Of Office' This Week 📧😂 #shorts",
+ "description": "When Everyone Is 'Out Of Office' This Week 📧😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #officehumor #outofoffice",
+ "tags": [
+  "out of office",
+  "back to work",
+  "holiday week",
+  "office humor",
+  "work memes",
+  "boss vs employee",
+  "relatable",
+  "funny",
+  "new year",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "office",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "suit",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Why did you all *ignore* my 40 emails?",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "wide",
+    "mark": "anger",
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "normal"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Sorry, I'm out of *office* until January.",
+    "face": "normal",
+    "pose": "wave",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You're *standing* right in front of me!",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "pop",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "This is my *auto*-reply, sir.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Auto-replies don't *talk*.",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Mine is the *premium* version.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "sparkle",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then why did you *come* in?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The office has *free* heating.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I'm forwarding this to *HR*!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "anger",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "HR is out of *office* too.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then *I'll* handle it myself!",
+    "face": "angry",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Can't. Your auto-reply says you're *skiing*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}
