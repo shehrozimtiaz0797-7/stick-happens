@@ -438,5 +438,50 @@
    }
   ],
   "note": "Day 4 of Dave & Kevin (slots 0-1). Trends: New Year's Eve countdown (competitor watcher: 'that one friend on NYE starts the countdown too early'), viral 'hmph' dance trend (Fast Company 22 Dec, TikTok), the out-of-office week between Christmas and New Year, end-of-year 'year recap' posts. Scenes home/bedroom/office/jail avoid 27 Dec's gym/street/cafe/park. No shopping angles; Prabhat avoided. Prisoner shirt grey (orange stays Dave's). Next stats check 29 Dec."
+ },
+ {
+  "date": "2026-12-29",
+  "videos": [
+   {
+    "id": "2026-12-29-dave-dog-fireworks",
+    "slot": 0,
+    "topic": "New Year's Eve fireworks and scared dogs (seasonal worry for pet owners): Dave 'trains' the dog with pots and pans",
+    "scene": "kitchen",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 59
+   },
+   {
+    "id": "2026-12-29-dave-10000-steps",
+    "slot": 1,
+    "topic": "New Year's resolution #1 'get fit' (YouGov 2027: 24%): Dave's genius plan for 10,000 steps a day is shaking his phone",
+    "scene": "park",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 61
+   },
+   {
+    "id": "2026-12-29-december-me-january-me",
+    "slot": 2,
+    "topic": "Twixmas procrastination meme ('January me can handle it'): December Me dumps every task on January Me",
+    "scene": "plain",
+    "characters": [],
+    "hook_score": 59
+   },
+   {
+    "id": "2026-12-29-nye-plan-sleeping",
+    "slot": 3,
+    "topic": "Staying home on New Year's Eve (surveys: many plan to stay in, 1 in 5 go to bed early; TikTok 'everybody goes out partying except me' format)",
+    "scene": "cafe",
+    "characters": [],
+    "hook_score": 59
+   }
+  ],
+  "note": "Day 5 of Dave & Kevin (slots 0-1). Trends: New Year's Eve fireworks vs scared pets, resolution #1 'get fit' (YouGov 2027: 24%), Twixmas 'January me will handle it' memes, staying home on NYE / bed early (surveys; TikTok 'everybody goes out partying except me' format). Scenes kitchen/park/plain/cafe avoid 28 Dec's home/bedroom/office/jail. No shopping angles; Prabhat avoided. Titles now carry a number (title_score 94).",
+  "stats_check": "2026-12-28 (stick stats, early): 43 videos, 31,514 views, 26 subs. Best recent: Dave smart home 1,096, Dave bike 842, grandma video game 767, jail Christmas 762; 28 Dec so far hmph dance 422, countdown 230. Slot 3 (10:00 UTC) weakest lately (puppy 44, jail recap 26 in first hours). Tech/gadgets and family-at-home with Dave & Kevin do best."
  }
 ]

@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-29-dave-10000-steps",
+ "slot": 1,
+ "topic": "New Year's resolution #1 'get fit' (YouGov 2027: 24%): Dave's genius plan for 10,000 steps a day is shaking his phone",
+ "title": "Dave's Genius Plan For 10,000 Steps A Day 👟😂 #shorts",
+ "description": "Dave's Genius Plan For 10,000 Steps A Day 👟😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #newyearsresolution #davekevin",
+ "tags": [
+  "dave and kevin",
+  "new years resolutions",
+  "10000 steps",
+  "step counter",
+  "get fit",
+  "resolution fail",
+  "dad fails",
+  "new year 2027",
+  "fitness humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "park",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "My resolution: *10,000* steps a day. Never quit!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "But you walked *40* steps all December.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's why I have a *genius* plan.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I *shake* the phone. Steps go up!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, you're *cheating* your own resolution.",
+    "face": "shock",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Look! *Two* thousand steps already!",
+    "face": "happy",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "tick",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "And how many *real* steps?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Zero. My legs are *resting*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Five thousand! My arm is *burning*!",
+    "face": "scared",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sweat",
+    "sfx": "boing",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So only your *arm* got the workout.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Ten *thousand*! I did it!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Congrats. Your *arm* just ran a marathon.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

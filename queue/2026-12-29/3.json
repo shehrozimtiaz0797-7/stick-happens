@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-29-december-me-january-me",
+ "slot": 2,
+ "topic": "Twixmas procrastination meme ('January me can handle it'): December Me dumps every task on January Me",
+ "title": "December Me Left 400 Emails For January Me 📅😂 #shorts",
+ "description": "December Me Left 400 Emails For January Me 📅😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #procrastination #relatable",
+ "tags": [
+  "december me vs january me",
+  "new year",
+  "procrastination",
+  "january",
+  "twixmas",
+  "new years resolutions",
+  "adulting",
+  "relatable",
+  "funny",
+  "new year 2027",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "plain",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#495057",
+    "x": 330,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "suit",
+    "x": 750,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-3%",
+     "pitch": "-6Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "January me will *handle* everything. Easy!",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "angry"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Stop! Why did you leave me *400* emails?",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wait... are you *January* me?",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Yes. And you *booked* nothing!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I'm busy. Eating *cookies* in pajamas.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Also, you'll do the gym. And *taxes*.",
+    "face": "happy",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The gym AND *taxes*?!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "And you *promised* to learn Spanish.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "*You* promised that. Not me!",
+    "face": "angry",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Same person. Your *problem* now.",
+    "face": "smug",
+    "pose": "wave",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. Then I'll use the *same* trick.",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "*February* me will handle everything.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}
