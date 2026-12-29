@@ -487,5 +487,49 @@
   ],
   "note": "Day 5 of Dave & Kevin (slots 0-1). Trends: New Year's Eve fireworks vs scared pets, resolution #1 'get fit' (YouGov 2027: 24%), Twixmas 'January me will handle it' memes, staying home on NYE / bed early (surveys; TikTok 'everybody goes out partying except me' format). Scenes kitchen/park/plain/cafe avoid 28 Dec's home/bedroom/office/jail. No shopping angles; Prabhat avoided. Titles now carry a number (title_score 94).",
   "stats_check": "2026-12-28 (stick stats, early): 43 videos, 31,514 views, 26 subs. Best recent: Dave smart home 1,096, Dave bike 842, grandma video game 767, jail Christmas 762; 28 Dec so far hmph dance 422, countdown 230. Slot 3 (10:00 UTC) weakest lately (puppy 44, jail recap 26 in first hours). Tech/gadgets and family-at-home with Dave & Kevin do best."
+ },
+ {
+  "date": "2026-12-30",
+  "videos": [
+   {
+    "id": "2026-12-30-dave-five-minute-goodbye",
+    "slot": 0,
+    "topic": "The New Year party long goodbye (competitor watcher idea; everyday family moment before New Year's Eve parties): Dave says he is leaving 'in five minutes' for three hours",
+    "scene": "home",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 79
+   },
+   {
+    "id": "2026-12-30-dave-gym-resolution-early",
+    "slot": 1,
+    "topic": "New Year's resolution #1 'get fit / exercise more' (YouGov 2027: 24%; only 34% kept all their 2026 ones): Dave's resolution is 'go to the gym once' and he does it on 30 December",
+    "scene": "gym",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 61
+   },
+   {
+    "id": "2026-12-30-new-year-text-stuck",
+    "slot": 2,
+    "topic": "New Year's Eve midnight text jam: everyone sends 'Happy New Year' at 12:00 and messages get stuck (phones/internet)",
+    "scene": "street",
+    "characters": [],
+    "hook_score": 55
+   },
+   {
+    "id": "2026-12-30-office-cookies-before-diet",
+    "slot": 3,
+    "topic": "Last week before the January diet (YouGov 2027: 17% want to lose weight) and leftover holiday treats in the office: a coworker eats every cookie 'so the diet can start clean'",
+    "scene": "office",
+    "characters": [],
+    "hook_score": 61
+   }
+  ],
+  "note": "Day 6 of Dave & Kevin (slots 0-1). Trends: New Year party long goodbye (competitor watcher idea 29 Dec), resolution #1 get fit (YouGov 2027: 24%; 22% broke all 2026 ones), New Year's Eve midnight text jam, last week before the January diet + office holiday leftovers (YouGov: 17% lose weight). Scenes home/gym/street/office avoid 29 Dec's kitchen/park/plain/cafe. Stats 29 Dec (stick): Dave/Kevin Shorts 187-740 views at 1-3 days vs one-offs 47-767: no clear gap, keep 2/day until 1 Jan review. Local stills skipped (edge-tts blocked here)."
  }
 ]

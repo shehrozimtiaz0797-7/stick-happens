@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-30-new-year-text-stuck",
+ "slot": 2,
+ "topic": "New Year's Eve midnight text jam: everyone sends 'Happy New Year' at 12:00 and messages get stuck (phones/internet)",
+ "title": "My Happy New Year Text Arrived 1 Year Late 📱😂 #shorts",
+ "description": "My Happy New Year Text Arrived 1 Year Late 📱😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #happynewyear #relatable",
+ "tags": [
+  "happy new year text",
+  "new years eve",
+  "midnight texts",
+  "phone fails",
+  "network jammed",
+  "new year 2027",
+  "group chat",
+  "relatable",
+  "texting",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "street",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#495057",
+    "x": 330,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-1%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#2b2d36",
+    "x": 750,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Why did my New Year text *never* send?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You and everyone texted at *12*.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "But I wrote a *beautiful* message!",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "How long is it? Be *honest*.",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Just forty-two *paragraphs*. And photos.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "No wonder. You *broke* the internet.",
+    "face": "shock",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I'll try again. *Resend*!",
+    "face": "angry",
+    "pose": "up",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Resend! Resend! *RESEND*!",
+    "face": "angry",
+    "pose": "up",
+    "shot": "close",
+    "sfx": "boom",
+    "react": {
+     "b": {
+      "face": "scared"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Stop! You sent it *fifty* times!",
+    "face": "scared",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Relax. It's still *loading*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "*Ding*! Wait... I got one!",
+    "face": "happy",
+    "pose": "point",
+    "shot": "close",
+    "sfx": "ding",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "It's your message... from *last* year.",
+    "face": "shock",
+    "pose": "facepalm",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "sad",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

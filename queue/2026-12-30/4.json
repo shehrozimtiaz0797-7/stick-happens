@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-30-office-cookies-before-diet",
+ "slot": 3,
+ "topic": "Last week before the January diet (YouGov 2027: 17% want to lose weight) and leftover holiday treats in the office: a coworker eats every cookie 'so the diet can start clean'",
+ "title": "My Coworker Ate 40 Cookies Before His Diet 🍪😂 #shorts",
+ "description": "My Coworker Ate 40 Cookies Before His Diet 🍪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #officehumor #relatable",
+ "tags": [
+  "diet starts monday",
+  "new years diet",
+  "office snacks",
+  "coworkers",
+  "holiday leftovers",
+  "new year 2027",
+  "work humor",
+  "office humor",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "office",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f59f00",
+    "pants": "#343a40",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-1%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "suit",
+    "x": 750,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Why did you eat *40* cookies?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Diet starts in 2 days. Can't *waste* them.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So you're... *eating* the problem?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Exactly. Clean office, clean *body*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Also the *cake* from accounting.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That cake had a *name* on it!",
+    "face": "shock",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Yes. It said *Happy* New Year.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "It said happy *retirement*, Gary!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then I'm *celebrating* for him.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "When does this diet *actually* start?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "January first. *Sharp*. No excuses.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "...January first, *2028*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

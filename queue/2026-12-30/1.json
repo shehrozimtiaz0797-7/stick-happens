@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-30-dave-five-minute-goodbye",
+ "slot": 0,
+ "topic": "The New Year party long goodbye (competitor watcher idea; everyday family moment before New Year's Eve parties): Dave says he is leaving 'in five minutes' for three hours",
+ "title": "Dave Said 'Leaving In 5 Minutes' 3 Hours Ago 🚪😂 #shorts",
+ "description": "Dave Said 'Leaving In 5 Minutes' 3 Hours Ago 🚪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #newyearseve #davekevin",
+ "tags": [
+  "dave and kevin",
+  "long goodbye",
+  "leaving the party",
+  "dad jokes",
+  "new years eve party",
+  "new year 2027",
+  "family comedy",
+  "relatable",
+  "dad fails",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "home",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, you said *five* minutes 3 hours ago!",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Relax. Why stop before I say *goodbye*?",
+    "face": "smug",
+    "pose": "wave",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Bye Linda! Love the *new* curtains!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "medium",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That's the *fourth* time you said that.",
+    "face": "think",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "One quick *story*, then we leave.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, your stories have *chapters*.",
+    "face": "shock",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Okay, coat's on. *Really* leaving now.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Wait... is that *dessert* coming out?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "sparkle",
+    "react": {
+     "b": {
+      "face": "angry"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Don't you dare *sit* back down.",
+    "face": "angry",
+    "pose": "point",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Son, it's *rude* to skip dessert.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad... the hosts just went to *bed*.",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Perfect. Now *we're* the hosts!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}
