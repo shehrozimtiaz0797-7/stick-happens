@@ -535,5 +535,53 @@
    }
   ],
   "note": "Day 6 of Dave & Kevin (slots 0-1). Trends: New Year party long goodbye (competitor watcher idea 29 Dec), resolution #1 get fit (YouGov 2027: 24%; 22% broke all 2026 ones), New Year's Eve midnight text jam, last week before the January diet + office holiday leftovers (YouGov: 17% lose weight). Scenes home/gym/street/office avoid 29 Dec's kitchen/park/plain/cafe. Stats 29 Dec (stick): Dave/Kevin Shorts 187-740 views at 1-3 days vs one-offs 47-767: no clear gap, keep 2/day until 1 Jan review. Local stills skipped (edge-tts blocked here)."
+ },
+ {
+  "date": "2026-12-31",
+  "note": "Day 7 of Dave & Kevin (slots 0-1). Trends: New Year's Eve; competitor watcher idea 30 Dec (Kevin guards the last cake slice, Dave signs the logbook); viral TikTok '12 grapes under the table' NYE ritual; phone storage full before the midnight countdown; resolutions season (exercise more #1). Scenes kitchen/cafe/bedroom/jail avoid 30 Dec's home/gym/street/office. Slot 3 render failed twice on edge-tts with en-IN-PrabhatNeural (ConnectionClosedBeforeAudio at the same line): switched the prisoner to en-US-ChristopherNeural, uploaded on 3rd run. Dave/Kevin 48 h review due on 1 Jan 2027.",
+  "videos": [
+   {
+    "id": "2026-12-31-kevin-cake-night-shift",
+    "slot": 0,
+    "topic": "Guarding the last slice of the New Year's cake (competitor watcher idea 30 Dec: a tiny household habit treated as a duty; New Year's Eve family food): Kevin guards it with a logbook, Dave has been signing the logbook",
+    "scene": "kitchen",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 61,
+    "videoId": "Eb_sTeVs52Y"
+   },
+   {
+    "id": "2026-12-31-dave-grapes-under-table",
+    "slot": 1,
+    "topic": "Viral New Year's Eve trend: eating 12 grapes under the table at midnight for luck/love (TikTok 'grape theory', Spanish tradition): Dave does it under the wrong table in a cafe",
+    "scene": "cafe",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 63,
+    "videoId": "9Ubk7xouPis"
+   },
+   {
+    "id": "2026-12-31-phone-full-before-midnight",
+    "slot": 2,
+    "topic": "Phone storage full right before New Year's Eve midnight (everyone wants to film the countdown/fireworks; phones/internet): the friend frees space and fills it again with selfies",
+    "scene": "bedroom",
+    "characters": [],
+    "hook_score": 60,
+    "videoId": "u-Z1inFgzXI"
+   },
+   {
+    "id": "2026-12-31-inmate-resolution-go-out",
+    "slot": 3,
+    "topic": "New Year's resolutions season (exercise more is #1 in YouGov 2027 surveys): an inmate's resolution is 'go out more', then 'exercise more' with suspicious 'digging' cardio (voice changed to Christopher after en-IN-Prabhat failed twice in edge-tts)",
+    "scene": "jail",
+    "characters": [],
+    "hook_score": 59,
+    "videoId": "CEVFgzWTHZA"
+   }
+  ]
  }
 ]
