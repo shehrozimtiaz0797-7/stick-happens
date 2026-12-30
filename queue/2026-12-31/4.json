@@ -1,7 +1,7 @@
 {
  "id": "2026-12-31-inmate-resolution-go-out",
  "slot": 3,
- "topic": "New Year's resolutions season (exercise more is #1 in YouGov 2027 surveys): an inmate's resolution is 'go out more', then 'exercise more' with suspicious 'digging' cardio",
+ "topic": "New Year's resolutions season (exercise more is #1 in YouGov 2027 surveys): an inmate's resolution is 'go out more', then 'exercise more' with suspicious 'digging' cardio (voice changed to Christopher after en-IN-Prabhat failed twice in edge-tts)",
  "title": "Inmate's 2027 Resolution: Go Out More 🚪😂 #shorts",
  "description": "Inmate's 2027 Resolution: Go Out More 🚪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #newyearsresolution #funny",
  "tags": [
@@ -40,7 +40,7 @@
     "pants": "#868e96",
     "x": 750,
     "voice": {
-     "free": "en-IN-PrabhatNeural",
+     "free": "en-US-ChristopherNeural",
      "rate": "-2%",
      "pitch": "+0Hz"
     }
@@ -80,7 +80,7 @@
    },
    {
     "who": "b",
-    "say": "Fine. Then I'll *exercise* more.",
+    "say": "Fine. Then I *exercise* more.",
     "face": "happy",
     "pose": "shrug",
     "shot": "close",
