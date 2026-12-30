@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-31-dave-grapes-under-table",
+ "slot": 1,
+ "topic": "Viral New Year's Eve trend: eating 12 grapes under the table at midnight for luck/love (TikTok 'grape theory', Spanish tradition): Dave does it under the wrong table in a cafe",
+ "title": "Dave Tried The 12 Grapes Under The Table Trend 🍇😂 #shorts",
+ "description": "Dave Tried The 12 Grapes Under The Table Trend 🍇😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #12grapes #davekevin",
+ "tags": [
+  "dave and kevin",
+  "12 grapes under the table",
+  "grape theory",
+  "new years eve trend",
+  "new years eve",
+  "new year 2027",
+  "tiktok trend",
+  "dad fails",
+  "family comedy",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "cafe",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, why are you under the *table*?",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "12 grapes under here. You *never* lose luck!",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That trend is for finding *love*.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Love? I want luck finding *parking*.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "It's supposed to be at *midnight*.",
+    "face": "angry",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It's midnight *somewhere*, son. Grape one!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, everyone in here is *staring*.",
+    "face": "scared",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "They're just jealous of my *luck*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait. Where did you *get* those grapes?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "From the table I'm *under*.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Grape twelve! Lucky *year*, here I come!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad... our table is over *there*.",
+    "face": "think",
+    "pose": "point",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

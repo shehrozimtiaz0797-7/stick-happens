@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-31-phone-full-before-midnight",
+ "slot": 2,
+ "topic": "Phone storage full right before New Year's Eve midnight (everyone wants to film the countdown/fireworks; phones/internet): the friend frees space and fills it again with selfies",
+ "title": "My Phone Was Full 3 Hours Before Midnight 📱😂 #shorts",
+ "description": "My Phone Was Full 3 Hours Before Midnight 📱😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #newyearseve #relatable",
+ "tags": [
+  "phone storage full",
+  "storage full",
+  "new years eve",
+  "new year 2027",
+  "midnight countdown",
+  "screenshots",
+  "selfies",
+  "phone problems",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "bedroom",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#e64980",
+    "pants": "#343a40",
+    "x": 330,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#2b2b3a",
+    "x": 750,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Phone storage *full*, 3 hours before midnight!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "boom",
+    "mark": "!",
+    "react": {
+     "b": {
+      "face": "think"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So? Why not delete your old *photos*?",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I have nine thousand *screenshots*.",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Screenshots of *what*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Mostly my storage *full* warning.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then delete apps you never *open*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Fine. Goodbye, *gym* app. Barely knew you.",
+    "face": "sad",
+    "pose": "wave",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Your resolution starts *tomorrow*!",
+    "face": "shock",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then I'll *redownload* it tomorrow.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Done! One whole *gigabyte* free!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Great. Now you can film *midnight*.",
+    "face": "happy",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Too late. I *celebrated* with 300 selfies.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

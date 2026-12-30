@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-31-inmate-resolution-go-out",
+ "slot": 3,
+ "topic": "New Year's resolutions season (exercise more is #1 in YouGov 2027 surveys): an inmate's resolution is 'go out more', then 'exercise more' with suspicious 'digging' cardio",
+ "title": "Inmate's 2027 Resolution: Go Out More 🚪😂 #shorts",
+ "description": "Inmate's 2027 Resolution: Go Out More 🚪😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #newyearsresolution #funny",
+ "tags": [
+  "new years resolution",
+  "new year 2027",
+  "resolutions",
+  "exercise more",
+  "jail comedy",
+  "prison humor",
+  "escape",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "jail",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "police",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "prisoner",
+    "shirt": "#868e96",
+    "pants": "#868e96",
+    "x": 750,
+    "voice": {
+     "free": "en-IN-PrabhatNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Inmate! Your 2027 *resolution*, before midnight.",
+    "face": "angry",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "b": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Easy. This year, I go out *more*.",
+    "face": "smug",
+    "pose": "wave",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You have *nine* years left.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. Then I'll *exercise* more.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Good. The yard is open *daily*.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Running, push-ups, *digging*... normal cardio.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Did you just say *digging*?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Gardening! I meant *gardening*.",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "We don't have a *garden*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then my resolution: *start* one.",
+    "face": "happy",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Oh? Where would you *plant* it?",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Under my bed. It's going *really* well.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "react": {
+     "a": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}
