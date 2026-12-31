@@ -43,6 +43,8 @@ jobs:
           SH_YT_REFRESH_TOKEN: ${{ secrets.SH_YT_REFRESH_TOKEN }}
         run: |
           DAY=$(date -u -d tomorrow +%F)
+          # 31 Dec: GitHub often starts this schedule hours late; after midnight UTC "tomorrow" was one day too far (30 Dec got 7 videos)
+          if [ "${{ github.event_name }}" = "schedule" ]; then DAY=$(date -u -d '+10 hours' +%F); fi
           DIR=${DIR_IN:-$DAY}
           [ "$DIR" = "test" ] || DAY=$DIR
           # Backup (owner 19 Dec): if the Claude writer left this day short of 4 skits, take the missing slots
@@ -71,6 +73,8 @@ jobs:
             id=$(python -c "import json;print(json.load(open('$f'))['id'])")
             slot=$(python -c "import json;print(json.load(open('$f')).get('slot',0))")
             if python -c "import json,sys;h=json.load(open('history.json')) if __import__('os').path.exists('history.json') else [];sys.exit(0 if any(x['id']=='$id' for x in h) else 1)"; then echo "skip $id (done)"; continue; fi
+            # never two videos in one slot
+            if python -c "import json,sys;h=json.load(open('history.json')) if __import__('os').path.exists('history.json') else [];sys.exit(0 if any(x.get('publishAt')=='${DAY}T${S[$slot]}:00Z' for x in h) else 1)"; then echo "skip $id (slot $slot of $DAY already has a video)"; continue; fi
             echo "== $id (slot $slot)"
             python make.py "$f" "out/$id.mp4" || { echo "render failed: $id"; continue; }
             if [ "$DO_UPLOAD" = "true" ]; then python upload.py "$f" "out/$id.mp4" "${DAY}T${S[$slot]}:00Z" || echo "upload failed: $id"; fi
