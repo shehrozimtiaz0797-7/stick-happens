@@ -583,5 +583,52 @@
     "videoId": "CEVFgzWTHZA"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "note": "Day 8: Dave & Kevin now 3 of 4 (slots 0, 2, 3). 7-day review (stats 31 Dec 14:35 UTC, videos >= 48 h old, views at 2-3 days): Dave/Kevin 760, 274, 31, 17 (median ~150) vs own one-offs 752, 165, 33, 0 (median ~99): no clear gap, so the rule moves to 3 of 4. Slot 1 (03:00 UTC) is weak for everything (17-31 views), so the one-off goes there today. Competitor watcher: 'a person doing something silly NOW beats a joke about a plan' - all 4 skits are actions on New Year's Day, not plans. Trends: New Year's Day; resolutions 2027 (Ipsos: family time 82%, less phone 47%); polar bear plunges on 1 Jan (Vancouver, Coney Island, Toronto); Dry January 2027 (18% UK drinkers); group photo struggle (brain trends). Scenes home/park/street/gym avoid 31 Dec's kitchen/cafe/bedroom/jail.",
+  "videos": [
+   {
+    "id": "2027-01-01-dave-locked-our-phones",
+    "slot": 0,
+    "topic": "New Year's resolutions 2027: 'spend more time with family and friends' is #1 worldwide (Ipsos, 82%) and 'less time on phones' 47%: on New Year's morning Dave locks the family's phones in a box for family time, then needs a phone for everything",
+    "scene": "home",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 58
+   },
+   {
+    "id": "2027-01-01-polar-plunge-photographer",
+    "slot": 1,
+    "topic": "New Year's Day polar bear plunge (Vancouver, Coney Island, Toronto, Lake Michigan plunges on 1 Jan 2027): the friend who hyped the plunge stays dry as 'the photographer'",
+    "scene": "park",
+    "characters": [],
+    "hook_score": 59
+   },
+   {
+    "id": "2027-01-01-dave-first-photo-of-2027",
+    "slot": 2,
+    "topic": "New Year's Day family photo / struggling to take a group photo (Google Trends comedy pick 31 Dec; New Year photo and recap posts): Dave's self-timer photo takes all day and ends as a photo of his thumb",
+    "scene": "street",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 59
+   },
+   {
+    "id": "2027-01-01-dave-dry-january-water",
+    "slot": 3,
+    "topic": "Dry January 2027 starts today (18% of UK drinkers plan it; resolutions season): Dave thinks Dry January means no drinks at all and refuses water at the gym on New Year's Day",
+    "scene": "gym",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 64
+   }
+  ]
  }
 ]

@@ -1,0 +1,178 @@
+{
+ "id": "2027-01-01-dave-first-photo-of-2027",
+ "slot": 2,
+ "topic": "New Year's Day family photo / struggling to take a group photo (Google Trends comedy pick 31 Dec; New Year photo and recap posts): Dave's self-timer photo takes all day and ends as a photo of his thumb",
+ "title": "Dave Took The First Family Photo Of 2027 📸😂 #shorts",
+ "description": "Dave Took The First Family Photo Of 2027 📸😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #newyear #davekevin",
+ "tags": [
+  "dave and kevin",
+  "family photo",
+  "self timer",
+  "group photo",
+  "new years day",
+  "new year 2027",
+  "dad fails",
+  "dad jokes",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "street",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, that's your ninth try. Why not *stop*?",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "wide",
+    "sfx": "pop",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "First family photo of *2027*! Ten seconds!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Timer's on. Run, run, *run*!",
+    "face": "shock",
+    "pose": "up",
+    "shot": "medium",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You tripped over the *tripod* again.",
+    "face": "think",
+    "pose": "facepalm",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It *moves* when I'm not looking!",
+    "face": "angry",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, the sun is going *down*.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Last try. Everybody *smile*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad... everybody else went *home*.",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then it's a father-son *classic*!",
+    "face": "happy",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. Let me *see* it.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad. It's a photo of your *thumb*.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Perfect. Thumbs *up* for 2027!",
+    "face": "smug",
+    "pose": "up",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

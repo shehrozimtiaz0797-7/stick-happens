@@ -1,0 +1,178 @@
+{
+ "id": "2027-01-01-dave-dry-january-water",
+ "slot": 3,
+ "topic": "Dry January 2027 starts today (18% of UK drinkers plan it; resolutions season): Dave thinks Dry January means no drinks at all and refuses water at the gym on New Year's Day",
+ "title": "Dave Thought Dry January Means No Water 💧😂 #shorts",
+ "description": "Dave Thought Dry January Means No Water 💧😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #dryjanuary #davekevin",
+ "tags": [
+  "dave and kevin",
+  "dry january",
+  "dry january 2027",
+  "new year resolution",
+  "new years day",
+  "gym",
+  "dad fails",
+  "dad jokes",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "gym",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, why won't you drink your *water*?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Dry January! *31* days. I never quit!",
+    "face": "smug",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "That's about *alcohol*, Dad.",
+    "face": "think",
+    "pose": "facepalm",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I don't drink alcohol. Too *easy*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "So I quit everything *wet*.",
+    "face": "happy",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You just did forty *push-ups*.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Sweat goes *out*. That's allowed.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Your lips look like a *desert*.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "react": {
+     "a": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's my *willpower* showing.",
+    "face": "scared",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, it's been *one* hour.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Okay... new plan. Big *change*.",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Dry January starts in *February*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

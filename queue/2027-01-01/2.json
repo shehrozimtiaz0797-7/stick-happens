@@ -1,0 +1,180 @@
+{
+ "id": "2027-01-01-polar-plunge-photographer",
+ "slot": 1,
+ "topic": "New Year's Day polar bear plunge (Vancouver, Coney Island, Toronto, Lake Michigan plunges on 1 Jan 2027): the friend who hyped the plunge stays dry as 'the photographer'",
+ "title": "My Friend's 1 January Polar Plunge Plan 🥶😂 #shorts",
+ "description": "My Friend's 1 January Polar Plunge Plan 🥶😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #polarplunge #newyear",
+ "tags": [
+  "polar plunge",
+  "polar bear plunge",
+  "new years day",
+  "new year 2027",
+  "cold water",
+  "friends",
+  "that one friend",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "park",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-GB-OliverNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#e64980",
+    "pants": "#343a40",
+    "x": 750,
+    "voice": {
+     "free": "en-AU-NatashaNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "New year, new you! *Polar* plunge!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "!",
+    "react": {
+     "b": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Lake's *frozen*! Why do I never learn?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's how you know it's *working*!",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. We jump *together*, right?",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Together! Three... two... *one*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "I can't feel my *legs*!",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "sfx": "boom",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Wait. Why are *you* still dry?",
+    "face": "angry",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "anger",
+    "react": {
+     "a": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Someone has to take the *photo*!",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You said that *last* year!",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "And the photo came out *great*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay. Show me *this* one.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Oops. Lens cap. One more *jump*?",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}
