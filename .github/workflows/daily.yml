@@ -81,6 +81,9 @@ jobs:
           git config user.name stick-bot; git config user.email stick-bot@users.noreply.github.com
           if [ -f history.json ]; then git add history.json; git commit -m "history $(date -u +%F)" || true; git pull --rebase -q || true; git push || true; fi
           if ls out/*.mp4 >/dev/null 2>&1; then
+            # 31 Dec: a second run for the same day keeps the films of the first one (Facebook, Instagram and TikTok take them from here)
+            D=$(ls out/*.mp4 | head -1 | xargs basename | cut -c1-10)
+            if git fetch -q --depth 1 origin out:refs/remotes/origin/out-old 2>/dev/null; then for m in $(git ls-tree --name-only refs/remotes/origin/out-old | grep "^$D-.*mp4$"); do [ -f "out/$m" ] || git show "refs/remotes/origin/out-old:$m" > "out/$m"; done; fi
             cp out/*.mp4 /tmp/; git checkout -q --orphan out; git rm -rq --cached . >/dev/null 2>&1 || true
             rm -rf -- * .github 2>/dev/null || true; cp /tmp/*.mp4 .; git add *.mp4; git commit -qm "previews $(date -u +%F)"; git push -fq origin out
           fi
