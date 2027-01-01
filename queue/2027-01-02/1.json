@@ -1,0 +1,181 @@
+{
+ "id": "2027-01-02-dave-chocolate-tin",
+ "slot": 0,
+ "topic": "After-Christmas chocolate tin leftovers + 'eat healthier/lose weight' resolutions (Ipsos 2027); competitor watcher idea for 2 Jan (the 'full' tin of carefully folded empty wrappers): Dave swears his diet is perfect, the tin is only wrappers, Grandma wants one",
+ "title": "Dave Swears He Didn't Touch The Chocolate Tin 🍫😂 #shorts",
+ "description": "Dave Swears He Didn't Touch The Chocolate Tin 🍫😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #newyeardiet #davekevin",
+ "tags": [
+  "dave and kevin",
+  "chocolate tin",
+  "christmas leftovers",
+  "new year diet",
+  "diet fail",
+  "new year resolution",
+  "dad fails",
+  "dad jokes",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "kitchen",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, why is your full tin so *light*?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Day 2 of my diet. Never *touched* it!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Then why does it *crinkle* like paper?",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's how *fancy* chocolate sounds.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "There's chocolate on your *eyebrow*.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "medium",
+    "react": {
+     "a": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "New year, new *birthmark*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Grandma's here. She wants the *gold* one.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "ding",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "No problem. Grandma, help *yourself*!",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "wide",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, she's unwrapping it right *now*.",
+    "face": "scared",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Relax. I folded every wrapper *perfectly*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Folded around *what*?",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "One *grape* each. Happy new year!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

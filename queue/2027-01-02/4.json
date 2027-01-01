@@ -1,0 +1,173 @@
+{
+ "id": "2027-01-02-dave-seven-jackets",
+ "slot": 3,
+ "topic": "Cold snap / first snow of New Year's weekend 2027 (Colorado, US forecasts) + backup brain pick 'wearing five layers to step outside': Dave wears seven jackets for a 2-minute walk to the cafe",
+ "title": "Dave Wore 7 Jackets To Walk 2 Minutes 🧥😂 #shorts",
+ "description": "Dave Wore 7 Jackets To Walk 2 Minutes 🧥😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #winter #davekevin",
+ "tags": [
+  "dave and kevin",
+  "winter layers",
+  "cold weather",
+  "too many jackets",
+  "winter 2027",
+  "snow day",
+  "dad fails",
+  "dad jokes",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts"
+ ],
+ "skit": {
+  "scene": "cafe",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, why are you wearing *7* jackets?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Winter, Kevin. You *never* know.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The cafe was two minutes *away*.",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Two *freezing* minutes.",
+    "face": "shock",
+    "pose": "up",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "It's not even *snowing*.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Not *yet*. I'm a planner.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay. Order your *coffee*.",
+    "face": "normal",
+    "pose": "wave",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Kevin... I can't reach my *wallet*.",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Which jacket is it *in*?",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Jacket one. The *bottom* one.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "close",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine, I'll pay. *Hot* coffee?",
+    "face": "normal",
+    "pose": "facepalm",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "*Iced*. I'm melting in here.",
+    "face": "scared",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sweat",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

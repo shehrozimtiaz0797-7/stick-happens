@@ -1,0 +1,174 @@
+{
+ "id": "2027-01-02-still-writing-2026",
+ "slot": 1,
+ "topic": "Writing the wrong year in January (backup brain Google Trends pick 1 Jan 2027: 'accidentally writing the wrong year on paper'); first working days of 2027: a coworker dates everything 2026 until the form is her bonus",
+ "title": "My Coworker Still Writes 2026 On Everything 📝😂 #shorts",
+ "description": "My Coworker Still Writes 2026 On Everything 📝😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #officehumor #newyear",
+ "tags": [
+  "writing the wrong year",
+  "2026 vs 2027",
+  "new year 2027",
+  "back to work",
+  "coworker",
+  "office humor",
+  "work life",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "office",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "suit",
+    "shirt": "#495057",
+    "pants": "#212529",
+    "x": 330,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#e64980",
+    "pants": "#343a40",
+    "x": 750,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-1%",
+     "pitch": "+0Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "Why did you date every form *2026*?",
+    "face": "angry",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "boom",
+    "mark": "anger",
+    "react": {
+     "b": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Sorry! My hand never left *holiday*.",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Fix it. Write the *new* year.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Done! Twenty twenty-*six*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's the *old* year!",
+    "face": "shock",
+    "pose": "facepalm",
+    "shot": "medium",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "But it still *feels* new.",
+    "face": "think",
+    "pose": "think",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Okay. One *last* form.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Sure. What's this one *for*?",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Your *bonus*. Just date it.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "January second, twenty twenty-*seven*!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "sfx": "whoosh",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "So you *can* do it!",
+    "face": "shock",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "For money, I can see the *future*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "sparkle",
+    "react": {
+     "a": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

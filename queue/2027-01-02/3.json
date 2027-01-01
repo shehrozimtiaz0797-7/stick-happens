@@ -1,0 +1,180 @@
+{
+ "id": "2027-01-02-dave-sleep-resolution",
+ "slot": 2,
+ "topic": "'Get better sleep' and 'less time on phones' resolutions 2027 (IBTimes/Ipsos: 47% want less phone time): Dave's sleep resolution is watching sleep-tip videos in bed at 3 AM",
+ "title": "Dave's Sleep Resolution Lasted Until 3 AM 😴😂 #shorts",
+ "description": "Dave's Sleep Resolution Lasted Until 3 AM 😴😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #sleep #davekevin",
+ "tags": [
+  "dave and kevin",
+  "sleep resolution",
+  "better sleep",
+  "new year resolution",
+  "doom scrolling",
+  "3am",
+  "phone addiction",
+  "dad fails",
+  "dad jokes",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts"
+ ],
+ "skit": {
+  "scene": "bedroom",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, it's *3 AM*. Why are you up?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Day 2 of my *sleep* resolution. Never better!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "On your *phone*?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Watching sleep tips. *Forty* so far.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Tip one says put the phone *down*.",
+    "face": "normal",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Skipped it. Looked too *easy*.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "What did tip *forty* say?",
+    "face": "think",
+    "pose": "think",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Sleep eight hours. Very *inspiring*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Your alarm rings in one *hour*.",
+    "face": "shock",
+    "pose": "facepalm",
+    "shot": "medium",
+    "sfx": "tick",
+    "mark": "!",
+    "react": {
+     "a": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then I'll sleep *faster*.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "How do you sleep *faster*?",
+    "face": "think",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Great question. I'll find a *video*.",
+    "face": "happy",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "sparkle",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}
