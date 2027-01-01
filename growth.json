@@ -634,5 +634,56 @@
     "videoId": "b90j8AcmVmo"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "note": "Day 9: Dave & Kevin 3 of 4 (slots 0, 2, 3); one-off in weak slot 1. Following competitor watcher 31 Dec/1 Jan: New Year is over, so everyday things Dave does NOW (leftover chocolate tin, 3 AM phone, too many jackets), not plans. Trends: resolutions 2027 (IBTimes/Ipsos: family 82%, exercise 75%, less phone 47%, sleep), wrong-year writing and winter layers (brain trends 1 Jan), New Year's weekend snow (US). Scenes kitchen/office/bedroom/cafe avoid 1 Jan's home/park/street/gym. All 4 rendered and uploaded on the first run. Next stats review 3 Jan.",
+  "videos": [
+   {
+    "id": "2027-01-02-dave-chocolate-tin",
+    "slot": 0,
+    "topic": "After-Christmas chocolate tin leftovers + 'eat healthier' resolutions; competitor watcher idea for 2 Jan (the 'full' tin of folded empty wrappers): Dave swears his diet is perfect, refilled the wrappers with grapes for Grandma",
+    "scene": "kitchen",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 57,
+    "videoId": "L1T0tytjBTg"
+   },
+   {
+    "id": "2027-01-02-still-writing-2026",
+    "slot": 1,
+    "topic": "Writing the wrong year in January (backup brain Google Trends pick 1 Jan): a coworker dates everything 2026 until the form is her bonus",
+    "scene": "office",
+    "characters": [],
+    "hook_score": 58,
+    "videoId": "MnaIHfEhdfI"
+   },
+   {
+    "id": "2027-01-02-dave-sleep-resolution",
+    "slot": 2,
+    "topic": "'Get better sleep' + 'less phone time' (47%, Ipsos 2027) resolutions: Dave watches sleep-tip videos at 3 AM",
+    "scene": "bedroom",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 58,
+    "videoId": "FxT4Q1aayME"
+   },
+   {
+    "id": "2027-01-02-dave-seven-jackets",
+    "slot": 3,
+    "topic": "Cold snap / first snow of New Year's weekend + brain pick 'wearing five layers to step outside': Dave wears 7 jackets for a 2-minute walk to the cafe, can't reach his wallet",
+    "scene": "cafe",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 61,
+    "videoId": "-RA9hbTIGVQ"
+   }
+  ]
  }
 ]
