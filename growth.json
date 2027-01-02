@@ -685,5 +685,52 @@
     "videoId": "-RA9hbTIGVQ"
    }
   ]
+ },
+ {
+  "date": "2027-01-03",
+  "note": "Day 10: Dave & Kevin 3 of 4 (slots 0, 2, 3); one-off in weak slot 1. Competitor watcher 2 Jan: Dave misunderstanding ONE simple thing is our best kind ('watch your weight' idea used). Trends: first weekend of 2027 and back to work/school on 4 Jan (Sunday scaries articles, 'everyone hates January'), when to take down the Christmas tree (Twelfth Night 5-6 Jan), January gym rush. Scenes home/classroom/street/gym avoid 2 Jan's kitchen/office/bedroom/cafe. Local stills skipped (no TTS here). Next stats review 3 Jan.",
+  "videos": [
+   {
+    "id": "2027-01-03-dave-watch-your-weight",
+    "slot": 0,
+    "topic": "New Year 'lose weight' resolutions + first doctor visits of January; competitor watcher idea 2 Jan (the doctor tells Dave to 'watch his weight', he sits in front of the scale all night, Kevin brings popcorn): Dave takes 'watch your weight' literally",
+    "scene": "home",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 62
+   },
+   {
+    "id": "2027-01-03-teacher-dog-ate-it",
+    "slot": 1,
+    "topic": "Back to school after winter break (most US/UK schools return 4-6 Jan 2027; 'everyone hates January' on TikTok): a teacher demands the winter-break homework, then the student asks for the December test grades",
+    "scene": "classroom",
+    "characters": [],
+    "hook_score": 55
+   },
+   {
+    "id": "2027-01-03-dave-takes-down-tree",
+    "slot": 2,
+    "topic": "Taking down the Christmas tree: first weekend of January 2027, Twelfth Night 5-6 Jan ('when to take down your tree in 2027' articles): Dave's genius one-move plan, ornaments still on, drags it down the street",
+    "scene": "street",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 56
+   },
+   {
+    "id": "2027-01-03-dave-gym-tent",
+    "slot": 3,
+    "topic": "January gym rush 2027 (gyms packed with New Year resolution members, 'gym owners in January' memes): Dave pitches a tent by the treadmill to wait until the new members quit in February",
+    "scene": "gym",
+    "characters": [
+     "Dave",
+     "Kevin"
+    ],
+    "hook_score": 59
+   }
+  ]
  }
 ]

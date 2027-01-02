@@ -1,0 +1,180 @@
+{
+ "id": "2027-01-03-dave-watch-your-weight",
+ "slot": 0,
+ "topic": "New Year 'lose weight' resolutions + first doctor visits of January; competitor watcher idea 2 Jan (the doctor tells Dave to 'watch his weight', he sits in front of the scale all night, Kevin brings popcorn): Dave takes 'watch your weight' literally",
+ "title": "Dave Was Told To Watch His Weight ⚖️😂 #shorts",
+ "description": "Dave Was Told To Watch His Weight ⚖️😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #newyeardiet #davekevin",
+ "tags": [
+  "dave and kevin",
+  "watch your weight",
+  "new year diet",
+  "weight loss resolution",
+  "doctor advice",
+  "dad fails",
+  "dad jokes",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "home",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, you've watched that scale *6 hours*. Why?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Doctor said watch my *weight*. Never stop.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "He meant *lose* weight, Dad.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "No. He said *watch*. So I'm watching.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The number hasn't moved *once*.",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Because I'm *scaring* it.",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "close",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You're eating *chips* while you watch.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "medium",
+    "sfx": "boing",
+    "react": {
+     "a": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Snacks for the *stakeout*, Kevin.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Fine. I made you *popcorn*.",
+    "face": "normal",
+    "pose": "wave",
+    "shot": "wide",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Finally, someone who *supports* me!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, nobody's even *standing* on it.",
+    "face": "think",
+    "pose": "facepalm",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Exactly. Zero pounds. *Nailed* it!",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

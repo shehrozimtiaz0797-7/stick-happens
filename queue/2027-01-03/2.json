@@ -1,0 +1,179 @@
+{
+ "id": "2027-01-03-teacher-dog-ate-it",
+ "slot": 1,
+ "topic": "Back to school after winter break (most US/UK schools return 4-6 Jan 2027; 'everyone hates January' on TikTok): a teacher demands the winter-break homework, then the student asks for the December test grades",
+ "title": "Teacher Wants Winter Break Homework 📚😂 #shorts",
+ "description": "Teacher Wants Winter Break Homework 📚😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\n#shorts #stickman #comedy #backtoschool #teacher",
+ "tags": [
+  "back to school",
+  "winter break homework",
+  "the dog ate my homework",
+  "teacher vs student",
+  "school humor",
+  "classroom comedy",
+  "january",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "classroom",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#7048e8",
+    "pants": "#212529",
+    "x": 330,
+    "voice": {
+     "free": "en-US-JennyNeural",
+     "rate": "-1%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#2f9e44",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.1,
+    "voice": {
+     "free": "en-US-ChristopherNeural",
+     "rate": "-1%",
+     "pitch": "+15Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "a",
+    "say": "3 weeks off. What happened to your *homework*?",
+    "face": "angry",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "!",
+    "react": {
+     "b": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "My dog *ate* it. I never lie.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "You told me you have a *cat*.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The cat *trained* the dog.",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Then bring me the *dog*.",
+    "face": "angry",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "anger",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "He's *embarrassed*. He stayed home.",
+    "face": "sad",
+    "pose": "facepalm",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Worst *excuse* I've ever heard.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "wide",
+    "sfx": "boing",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Okay. Where are our December *tests*?",
+    "face": "think",
+    "pose": "point",
+    "shot": "medium",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "shock"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Those? They're... *marked*. Mostly.",
+    "face": "scared",
+    "pose": "shrug",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Great! Can we see our *grades*?",
+    "face": "happy",
+    "pose": "up",
+    "shot": "medium",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Well... it's *complicated*.",
+    "face": "scared",
+    "pose": "think",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "My dog *ate* them.",
+    "face": "sad",
+    "pose": "shrug",
+    "shot": "close",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

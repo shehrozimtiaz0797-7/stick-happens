@@ -1,0 +1,175 @@
+{
+ "id": "2027-01-03-dave-gym-tent",
+ "slot": 3,
+ "topic": "January gym rush 2027 (gyms packed with New Year resolution members, 'gym owners in January' memes): Dave pitches a tent by the treadmill to wait until the new members quit in February",
+ "title": "Dave Camps In The Gym Until February ⛺😂 #shorts",
+ "description": "Dave Camps In The Gym Until February ⛺😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #gymhumor #davekevin",
+ "tags": [
+  "dave and kevin",
+  "january gym",
+  "new year gym rush",
+  "gym humor",
+  "new year resolution",
+  "gym fails",
+  "dad fails",
+  "dad jokes",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "gym",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, your *tent's* been here 3 days. Why?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "January people always *quit*. I'll wait.",
+    "face": "smug",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "So you're *camping* here?",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "They're all gone by *February*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You brought a *pillow*.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "And snacks. *Forty* snacks.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "You're eating more than you *lift*.",
+    "face": "think",
+    "pose": "facepalm",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It's called *bulking*, Kevin.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The treadmill is free right *now*.",
+    "face": "normal",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "ding",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Too risky. Could be a *trap*.",
+    "face": "scared",
+    "pose": "think",
+    "shot": "close",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, it's February. Everyone *left*.",
+    "face": "shock",
+    "pose": "up",
+    "shot": "medium",
+    "mark": "!",
+    "sfx": "whoosh",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Perfect. I'll start *next* January.",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "mark": "sparkle",
+    "react": {
+     "b": {
+      "face": "angry",
+      "mark": "anger"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}

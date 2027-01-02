@@ -1,0 +1,179 @@
+{
+ "id": "2027-01-03-dave-takes-down-tree",
+ "slot": 2,
+ "topic": "Taking down the Christmas tree: first weekend of January 2027, Twelfth Night 5-6 Jan ('when to take down your tree in 2027' articles): Dave's genius one-move plan, ornaments still on, drags it down the street",
+ "title": "Dave Takes Down The Christmas Tree 🎄😂 #shorts",
+ "description": "Dave Takes Down The Christmas Tree 🎄😂\n\nOriginal stickman comedy. New skits every day on Stick Happens. Subscribe so you don't miss tomorrow's one!\n\nMore Dave & Kevin every day on Stick Happens.\n\n#shorts #stickman #comedy #christmastree #davekevin",
+ "tags": [
+  "dave and kevin",
+  "take down christmas tree",
+  "christmas decorations",
+  "after christmas",
+  "genius plan",
+  "dad fails",
+  "dad jokes",
+  "family comedy",
+  "relatable",
+  "funny",
+  "stickman",
+  "stickman comedy",
+  "shorts",
+  "comedy"
+ ],
+ "skit": {
+  "scene": "street",
+  "end_shot": "wide",
+  "lead": 0.3,
+  "tail": 1.4,
+  "cast": {
+   "a": {
+    "outfit": "casual",
+    "shirt": "#f76707",
+    "pants": "#2b2b3a",
+    "x": 330,
+    "voice": {
+     "free": "en-US-GuyNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    }
+   },
+   "b": {
+    "outfit": "casual",
+    "shirt": "#1098ad",
+    "pants": "#343a40",
+    "x": 750,
+    "scale": 1.15,
+    "voice": {
+     "free": "en-US-EricNeural",
+     "rate": "-2%",
+     "pitch": "+10Hz"
+    }
+   }
+  },
+  "lines": [
+   {
+    "who": "b",
+    "say": "Dad, why are you dragging the *tree* outside?",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "pop",
+    "mark": "?",
+    "react": {
+     "a": {
+      "face": "smug"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "Genius plan. You never take it down *twice*.",
+    "face": "happy",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "The ornaments are still *on* it.",
+    "face": "think",
+    "pose": "hips",
+    "shot": "medium",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "So next December it's *ready*!",
+    "face": "smug",
+    "pose": "point",
+    "shot": "close",
+    "mark": "sparkle",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Where will you even *keep* it?",
+    "face": "normal",
+    "pose": "shrug",
+    "shot": "medium",
+    "mark": "?",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "In the garage. Wrapped in *cling film*.",
+    "face": "smug",
+    "pose": "hips",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "It's a *real* tree, Dad.",
+    "face": "think",
+    "pose": "facepalm",
+    "shot": "medium",
+    "mark": "sweat",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "It's shedding. Like a *dog*. Normal.",
+    "face": "happy",
+    "pose": "shrug",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "It's leaving needles *everywhere*.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "wide",
+    "sfx": "whoosh",
+    "react": {
+     "a": {
+      "face": "scared",
+      "mark": "sweat"
+     }
+    },
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "That's a *trail*. So we find home.",
+    "face": "smug",
+    "pose": "up",
+    "shot": "close",
+    "pause": 0.2
+   },
+   {
+    "who": "b",
+    "say": "Dad, our tree's still in the *house*.",
+    "face": "shock",
+    "pose": "point",
+    "shot": "close",
+    "mark": "!",
+    "pause": 0.2
+   },
+   {
+    "who": "a",
+    "say": "I know. This is the *neighbor's*.",
+    "face": "happy",
+    "pose": "wave",
+    "shot": "close",
+    "mark": "sparkle",
+    "react": {
+     "b": {
+      "face": "shock",
+      "mark": "!"
+     }
+    },
+    "pause": 0.2,
+    "after_sfx": "drum",
+    "shake": true
+   }
+  ]
+ }
+}
